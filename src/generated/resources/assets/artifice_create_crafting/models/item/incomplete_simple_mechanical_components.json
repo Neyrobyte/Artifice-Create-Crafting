@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "artifice_create_crafting:item/incomplete_simple_mechanical_components"
+  }
+}

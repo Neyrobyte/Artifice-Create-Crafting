@@ -1,0 +1,41 @@
+package nrb.artifice_create_crafting.datagen;
+
+import net.minecraft.data.PackOutput;
+import net.minecraft.resources.ResourceLocation;
+import net.neoforged.neoforge.client.model.generators.ModelFile;
+import net.neoforged.neoforge.common.data.ExistingFileHelper;
+import nrb.artifice_create_crafting.ArtificeCreateCrafting;
+import nrb.artifice_create_crafting.registry.ArtificeItems;
+
+public class ItemModelDataGen extends net.neoforged.neoforge.client.model.generators.ItemModelProvider {
+
+    public ItemModelDataGen(PackOutput output, ExistingFileHelper existingFileHelper) {
+        super(output, ArtificeCreateCrafting.MODID, existingFileHelper);
+    }
+
+    @Override
+    protected void registerModels() {
+        for (var item : ArtificeItems.ITEMS.getEntries()) {
+            ResourceLocation id = item.getId();
+            if (id == null || id.getPath().equals("incomplete_blackpowder_revolver")) {
+                continue;
+            }
+            generateTemplatedItem(id, id.withPrefix("item/"));
+        }
+//        basicItem(ArtificeCreateCraftingItems.TEST_ITEM.get());
+//        singleTexture(
+//                ArtificeCreateCraftingItems.TEST_ITEM.getRegisteredName(),
+//                mcLoc("item/generated"), "layer0", modLoc("item/test_item")
+//        );
+//        withExistingParent(
+//                ArtificeCreateCraftingItems.TEST_ITEM.getId().toString(),
+//                mcLoc("item/generated")).texture("layer0", "item/test_item"
+//        );
+    }
+
+    public void generateTemplatedItem(ResourceLocation item, ResourceLocation layer0Texture) {
+        getBuilder(item.toString())
+                .parent(new ModelFile.UncheckedModelFile("item/generated"))
+                .texture("layer0", layer0Texture);
+    }
+}

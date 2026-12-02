@@ -1,0 +1,6 @@
+{
+  "parent": "irons_artifice:item/gun_display",
+  "textures": {
+    "particle": "irons_artifice:item/flintlock"
+  }
+}
