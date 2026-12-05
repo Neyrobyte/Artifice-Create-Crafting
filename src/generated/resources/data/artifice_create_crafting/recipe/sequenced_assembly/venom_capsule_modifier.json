@@ -1,0 +1,98 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "tag": "c:plates/brass"
+  },
+  "results": [
+    {
+      "chance": 100.0,
+      "id": "irons_artifice:venom_capsule_modifier"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+        },
+        {
+          "item": "minecraft:glass_bottle"
+        }
+      ],
+      "results": [
+        {
+          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+        },
+        {
+          "tag": "c:nuggets/brass"
+        }
+      ],
+      "results": [
+        {
+          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+        },
+        {
+          "type": "neoforge:compound",
+          "amount": 1,
+          "children": [
+            {
+              "type": "neoforge:components",
+              "components": {
+                "create:potion_fluid_bottle_type": "regular",
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:poison"
+                }
+              },
+              "fluids": "create:potion"
+            },
+            {
+              "type": "neoforge:components",
+              "components": {
+                "create:potion_fluid_bottle_type": "regular",
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:long_poison"
+                }
+              },
+              "fluids": "create:potion"
+            },
+            {
+              "type": "neoforge:components",
+              "components": {
+                "create:potion_fluid_bottle_type": "regular",
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:strong_poison"
+                }
+              },
+              "fluids": "create:potion"
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+  }
+}

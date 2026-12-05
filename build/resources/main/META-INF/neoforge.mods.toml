@@ -32,7 +32,7 @@ displayName="Artifice Create Crafting" #mandatory
 authors="Neyrobyte" #optional
 
 # The description text for the mod (multi line!) (#mandatory)
-description='''Irons Artifice crafting recipes in Create mod styled'''
+description='''Irons Artifice crafting recipes in Create mod style'''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.
 [[mixins]]

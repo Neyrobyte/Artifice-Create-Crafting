@@ -55,12 +55,75 @@ public final class CompactingRecipesDataGen extends CompactingRecipeGen {
 
     GeneratedRecipe BLUNDERBUSS = create(
             IronsArtificeItems.BLUNDERBUSS.getId().getPath(), b -> {
-                repeat(b, IronsArtificeItems.MECHANICAL_COMPONENTS, 4, b::require);
+                repeat(b, IronsArtificeItems.MECHANICAL_COMPONENTS, 3, b::require);
                 repeat(b, Items.FLINT, 2, b::require);
                 repeat(b, ItemTags.LOGS, 5, b::require);
                 repeat(b, CommonMetal.IRON.plates, 16, b::require);
                 repeat(b, AllItems.ANDESITE_ALLOY, 8, b::require);
                 return b.output(IronsArtificeItems.BLUNDERBUSS, 1);
+            }
+    );
+
+    GeneratedRecipe INCENDIARY_TIP_MODIFIER = create(
+            IronsArtificeItems.INCENDIARY_TIP_MODIFIER.getId().getPath(), b -> {
+                repeat(b, Items.BLAZE_POWDER, 5, b::require);
+                repeat(b, AllItems.STURDY_SHEET, 3, b::require);
+                repeat(b, Tags.Items.INGOTS_IRON, 5, b::require);
+                return b.output(IronsArtificeItems.INCENDIARY_TIP_MODIFIER, 1);
+            }
+    );
+
+    GeneratedRecipe CHAIN_LIGHTNING = create(
+            IronsArtificeItems.CHAIN_LIGHTNING.getId().getPath(), b -> {
+                repeat(b, Items.LIGHTNING_ROD, 3, b::require);
+                repeat(b, CommonMetal.COPPER.plates, 6, b::require);
+                repeat(b, Items.REDSTONE, 5, b::require);
+                return b.output(IronsArtificeItems.CHAIN_LIGHTNING, 1);
+            }
+    );
+
+    GeneratedRecipe FROZEN_JACKET = create(
+            IronsArtificeItems.FROZEN_JACKET.getId().getPath(), b -> {
+                repeat(b, Items.BLUE_ICE, 8, b::require);
+                repeat(b, CommonMetal.IRON.plates, 6, b::require);
+                repeat(b, CommonMetal.IRON.nuggets, 12, b::require);
+                return b.output(IronsArtificeItems.FROZEN_JACKET, 1);
+            }
+    );
+
+    GeneratedRecipe SPIRAL_TIP_MODIFIER = create(
+            IronsArtificeItems.SPIRAL_TIP_MODIFIER.getId().getPath(), b -> {
+                repeat(b, Items.NAUTILUS_SHELL, 4, b::require);
+                repeat(b, CommonMetal.ZINC.ingots, 6, b::require);
+                repeat(b, Items.PRISMARINE_SHARD, 3, b::require);
+                return b.output(IronsArtificeItems.SPIRAL_TIP_MODIFIER, 1);
+            }
+    );
+
+    GeneratedRecipe BLACKPOWDER_CHARGE = create(
+            IronsArtificeItems.BLACKPOWDER_CHARGE.getId().getPath(), b -> {
+                repeat(b, IronsArtificeItems.BLACKPOWDER, 7, b::require);
+                repeat(b, Tags.Items.LEATHERS, 5, b::require);
+                repeat(b, Tags.Items.STRINGS, 2, b::require);
+                return b.output(IronsArtificeItems.BLACKPOWDER_CHARGE, 1);
+            }
+    );
+
+    GeneratedRecipe CHAIN_SHOT = create(
+            IronsArtificeItems.CHAIN_SHOT.getId().getPath(), b -> {
+                repeat(b, Items.CHAIN, 5, b::require);
+                repeat(b, AllItems.STURDY_SHEET, 6, b::require);
+                repeat(b, CommonMetal.IRON.ingots, 4, b::require);
+                return b.output(IronsArtificeItems.CHAIN_SHOT, 1);
+            }
+    );
+
+    GeneratedRecipe HOOK_SHOT_MODIFIER = create(
+            IronsArtificeItems.HOOK_SHOT_MODIFIER.getId().getPath(), b -> {
+                repeat(b, Items.CHAIN, 18, b::require);
+                repeat(b, AllItems.STURDY_SHEET, 2, b::require);
+                repeat(b, CommonMetal.IRON.ingots, 3, b::require);
+                return b.output(IronsArtificeItems.HOOK_SHOT_MODIFIER, 1);
             }
     );
 

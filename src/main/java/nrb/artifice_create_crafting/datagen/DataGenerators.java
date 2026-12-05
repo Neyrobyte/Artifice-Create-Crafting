@@ -8,9 +8,7 @@ import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import net.neoforged.neoforge.data.event.GatherDataEvent;
 import nrb.artifice_create_crafting.ArtificeCreateCrafting;
-import nrb.artifice_create_crafting.datagen.recipes.CompactingRecipesDataGen;
-import nrb.artifice_create_crafting.datagen.recipes.MechanicalCraftingRecipesDataGen;
-import nrb.artifice_create_crafting.datagen.recipes.SequencedAssemblyRecipesDataGen;
+import nrb.artifice_create_crafting.datagen.recipes.*;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -31,6 +29,11 @@ public final class DataGenerators {
         generator.addProvider(event.includeServer(), new SequencedAssemblyRecipesDataGen(output, registries));
         generator.addProvider(event.includeServer(), new CompactingRecipesDataGen(output, registries));
         generator.addProvider(event.includeServer(), new MechanicalCraftingRecipesDataGen(output, registries));
+        generator.addProvider(event.includeServer(), new MixingRecipesDataGen(output, registries));
+
+        generator.addProvider(event.includeServer(), new CraftingRecipesDataGen(output, registries));
+//        generator.addProvider(event.includeServer(), new RecipeRemovalProvider(output, registries));
+
         //        FLINTLOCK     ->      Compacting
         //        MUSKET     ->      Compacting
         //        BLUNDERBUSS     ->      Compacting + MechanicalCrafting
