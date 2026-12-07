@@ -6,7 +6,6 @@ import java.util.function.Consumer;
 import com.simibubi.create.AllItems;
 import com.simibubi.create.api.data.recipe.MixingRecipeGen;
 
-import com.simibubi.create.foundation.data.recipe.CommonMetal;
 import io.redspace.irons_artifice.registry.IronsArtificeItems;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;

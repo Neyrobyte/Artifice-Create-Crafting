@@ -1,6 +1,5 @@
 package nrb.artifice_create_crafting.datagen.recipes;
 
-import com.simibubi.create.AllItems;
 import com.simibubi.create.foundation.data.recipe.CommonMetal;
 import io.redspace.irons_artifice.IronsArtifice;
 import io.redspace.irons_artifice.registry.IronsArtificeItems;
@@ -14,7 +13,6 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.CraftingBookCategory;
 import net.minecraft.world.item.crafting.Ingredient;
-import net.minecraft.world.item.crafting.ShapedRecipe;
 import net.minecraft.world.item.crafting.ShapelessRecipe;
 import net.neoforged.neoforge.common.Tags;
 import net.neoforged.neoforge.common.conditions.FalseCondition;
