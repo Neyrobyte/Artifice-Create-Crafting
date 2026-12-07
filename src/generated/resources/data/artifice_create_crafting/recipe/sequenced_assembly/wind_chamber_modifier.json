@@ -1,0 +1,50 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "tag": "c:plates/copper"
+  },
+  "loops": 6,
+  "results": [
+    {
+      "chance": 100.0,
+      "id": "irons_artifice:wind_chamber_modifier"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+        },
+        {
+          "item": "minecraft:paper"
+        }
+      ],
+      "results": [
+        {
+          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+        },
+        {
+          "item": "minecraft:wind_charge"
+        }
+      ],
+      "results": [
+        {
+          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+  }
+}

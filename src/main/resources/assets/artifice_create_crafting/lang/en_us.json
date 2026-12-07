@@ -2,5 +2,6 @@
   "modmenu.nameTranslation.artifice_create_crafting": "Artifice Create Crafting",
   "item.artifice_create_crafting.incomplete_simple_mechanical_components": "Incomplete simple mechanical components",
   "item.artifice_create_crafting.incomplete_mechanical_components": "Incomplete mechanical components",
-  "item.artifice_create_crafting.incomplete_blackpowder_revolver": "Incomplete blackpowder revolver"
+  "item.artifice_create_crafting.incomplete_blackpowder_revolver": "Incomplete blackpowder revolver",
+  "recipe.artifice_create_crafting.assembly.haunting": "Haunting"
 }

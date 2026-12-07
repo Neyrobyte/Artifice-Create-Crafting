@@ -1,0 +1,43 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "item": "minecraft:ghast_tear"
+    },
+    {
+      "item": "minecraft:ghast_tear"
+    },
+    {
+      "item": "minecraft:ghast_tear"
+    },
+    {
+      "item": "create:rose_quartz"
+    },
+    {
+      "item": "create:rose_quartz"
+    },
+    {
+      "item": "create:rose_quartz"
+    },
+    {
+      "item": "create:rose_quartz"
+    },
+    {
+      "item": "minecraft:diamond"
+    },
+    {
+      "item": "minecraft:diamond"
+    },
+    {
+      "item": "minecraft:diamond"
+    },
+    {
+      "item": "irons_artifice:bullet"
+    }
+  ],
+  "results": [
+    {
+      "id": "irons_artifice:bloodletting_tip_modifier"
+    }
+  ]
+}

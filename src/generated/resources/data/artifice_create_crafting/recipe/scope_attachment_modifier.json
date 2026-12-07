@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "irons_artifice:simple_mechanical_components"
+    },
+    "P": {
+      "tag": "c:plates/copper"
+    },
+    "S": {
+      "item": "minecraft:spyglass"
+    }
+  },
+  "pattern": [
+    "S",
+    "C",
+    "P"
+  ],
+  "result": {
+    "count": 1,
+    "id": "irons_artifice:scope_attachment_modifier"
+  }
+}

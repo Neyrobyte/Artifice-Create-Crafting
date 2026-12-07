@@ -37,6 +37,9 @@ repositories {
         }
     }
 
+    maven {
+        url = "https://maven.blamejared.com/"
+    }
 }
 
 base {
@@ -136,6 +139,13 @@ dependencies {
     // GECKOLIB
     implementation "curse.maven:geckolib-388172:8893490"
 
+    // JEI
+    // Compile against the JEI API without adding it as a runtime dependency.
+    compileOnly("mezz.jei:jei-${project.minecraft_version}-neoforge-api:${project.jei_version}")
+
+    // Load the full JEI mod for development testing on NeoForge.
+    runtimeOnly("mezz.jei:jei-${project.minecraft_version}-neoforge:${project.jei_version}")
+
     // TFMG
     // It is planned!
     // implementation("curse.maven:create-industry-693815:8205648")
@@ -189,4 +199,12 @@ idea {
         downloadSources = true
         downloadJavadoc = true
     }
+}
+
+configurations {
+    localRuntime {
+        canBeConsumed = false
+        canBeResolved = false
+    }
+    runtimeClasspath.extendsFrom localRuntime
 }

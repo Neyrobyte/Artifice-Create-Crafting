@@ -1,0 +1,50 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "tag": "c:ores/netherite_scrap"
+  },
+  "loops": 10,
+  "results": [
+    {
+      "chance": 100.0,
+      "id": "irons_artifice:breaching_shell_modifier"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+        },
+        {
+          "item": "create:sturdy_sheet"
+        }
+      ],
+      "results": [
+        {
+          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+        },
+        {
+          "item": "minecraft:flint"
+        }
+      ],
+      "results": [
+        {
+          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+  }
+}

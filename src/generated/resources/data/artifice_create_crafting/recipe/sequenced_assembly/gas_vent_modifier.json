@@ -1,0 +1,63 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "tag": "c:plates/copper"
+  },
+  "loops": 5,
+  "results": [
+    {
+      "chance": 100.0,
+      "id": "irons_artifice:gas_vent_modifier"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+        },
+        {
+          "item": "irons_artifice:simple_mechanical_components"
+        }
+      ],
+      "results": [
+        {
+          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+        },
+        {
+          "tag": "c:plates/copper"
+        }
+      ],
+      "results": [
+        {
+          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+        }
+      ]
+    },
+    {
+      "type": "create:cutting",
+      "ingredients": [
+        {
+          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+        }
+      ],
+      "results": [
+        {
+          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+  }
+}

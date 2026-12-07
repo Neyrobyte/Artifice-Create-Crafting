@@ -1,0 +1,60 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "tag": "c:plates/gold"
+  },
+  "loops": 6,
+  "results": [
+    {
+      "chance": 100.0,
+      "id": "irons_artifice:bullet_box"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+        },
+        {
+          "tag": "c:plates/gold"
+        }
+      ],
+      "results": [
+        {
+          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+        }
+      ]
+    },
+    {
+      "type": "create:cutting",
+      "ingredients": [
+        {
+          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+        }
+      ],
+      "results": [
+        {
+          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+        }
+      ],
+      "results": [
+        {
+          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+  }
+}

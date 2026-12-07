@@ -29,10 +29,9 @@ public final class MixingRecipesDataGen extends MixingRecipeGen {
 
     GeneratedRecipe OVERCHARGED_POWDER = create(
             IronsArtificeItems.OVERCHARGED_POWDER.getId().getPath(), b -> {
-                repeat(b, Items.REDSTONE_BLOCK, 2, b::require);
                 repeat(b, IronsArtificeItems.BLACKPOWDER, 14, b::require);
                 repeat(b, Items.BLAZE_POWDER, 8, b::require);
-                repeat(b, AllItems.CINDER_FLOUR, 4, b::require);
+                repeat(b, AllItems.CINDER_FLOUR, 6, b::require);
                 return b.output(IronsArtificeItems.OVERCHARGED_POWDER, 1);
             }
     );
@@ -41,7 +40,7 @@ public final class MixingRecipesDataGen extends MixingRecipeGen {
             IronsArtificeItems.ANTIGRAVITY_MODIFIER.getId().getPath(), b -> {
                 repeat(b, IronsArtificeItems.BLACKPOWDER, 4, b::require);
                 repeat(b, Items.ENDER_PEARL, 6, b::require);
-                repeat(b, Items.PHANTOM_MEMBRANE, 4, b::require);
+                repeat(b, Items.PHANTOM_MEMBRANE, 2, b::require);
                 return b.output(IronsArtificeItems.ANTIGRAVITY_MODIFIER, 1);
             }
     );

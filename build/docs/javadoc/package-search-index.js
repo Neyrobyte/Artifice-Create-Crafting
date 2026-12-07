@@ -1,1 +1,0 @@
-packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"nrb.artifice_create_crafting"},{"l":"nrb.artifice_create_crafting.datagen"},{"l":"nrb.artifice_create_crafting.datagen.recipes"},{"l":"nrb.artifice_create_crafting.geo"},{"l":"nrb.artifice_create_crafting.item"},{"l":"nrb.artifice_create_crafting.registry"}];updateSearchResults();

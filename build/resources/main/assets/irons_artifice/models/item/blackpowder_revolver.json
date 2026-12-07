@@ -1,6 +1,0 @@
-{
-  "parent": "irons_artifice:item/pistol_display",
-  "textures": {
-    "particle": "irons_artifice:item/blackpowder_revolver"
-  }
-}

@@ -8,10 +8,14 @@ import io.redspace.irons_artifice.registry.IronsArtificeItems;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.ItemTags;
+import net.minecraft.tags.TagKey;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.crafting.Ingredient;
 import net.neoforged.neoforge.common.Tags;
 import nrb.artifice_create_crafting.ArtificeCreateCrafting;
 
+import java.util.Arrays;
 import java.util.concurrent.CompletableFuture;
 import java.util.function.Consumer;
 
@@ -45,7 +49,7 @@ public final class CompactingRecipesDataGen extends CompactingRecipeGen {
     GeneratedRecipe MUSKET = create(
             IronsArtificeItems.MUSKET.getId().getPath(), b -> {
                 repeat(b, IronsArtificeItems.SIMPLE_MECHANICAL_COMPONENTS, 3, b::require);
-                repeat(b, Tags.Items.STRINGS, 1, b::require);
+                repeat(b, Ingredient.of(Tags.Items.STRINGS), 1, b::require);
                 repeat(b, ItemTags.LOGS, 3, b::require);
                 repeat(b, CommonMetal.IRON.plates, 12, b::require);
                 repeat(b, AllItems.ANDESITE_ALLOY, 6, b::require);
@@ -124,6 +128,72 @@ public final class CompactingRecipesDataGen extends CompactingRecipeGen {
                 repeat(b, AllItems.STURDY_SHEET, 2, b::require);
                 repeat(b, CommonMetal.IRON.ingots, 3, b::require);
                 return b.output(IronsArtificeItems.HOOK_SHOT_MODIFIER, 1);
+            }
+    );
+
+    GeneratedRecipe ENCHANTED_BULLET_MODIFIER = create(
+            IronsArtificeItems.ENCHANTED_BULLET_MODIFIER.getId().getPath(), b -> {
+                repeat(b, Items.LAPIS_LAZULI, 6, b::require);
+                repeat(b, IronsArtificeItems.BULLET, 1, b::require);
+                repeat(b, CommonMetal.IRON.plates, 2, b::require);
+                repeat(b, AllItems.EXP_NUGGET, 3, b::require);
+                return b.output(IronsArtificeItems.ENCHANTED_BULLET_MODIFIER, 1);
+            }
+    );
+
+    GeneratedRecipe TRICK_BULLET_MODIFIER = create(
+            IronsArtificeItems.TRICK_BULLET_MODIFIER.getId().getPath(), b -> {
+                repeat(b, CommonMetal.GOLD.ingots, 8, b::require);
+                repeat(b, CommonMetal.GOLD.plates, 4, b::require);
+                repeat(b, IronsArtificeItems.BULLET, 1, b::require);
+                repeat(b, Items.SLIME_BALL, 3, b::require);
+                return b.output(IronsArtificeItems.TRICK_BULLET_MODIFIER, 1);
+            }
+    );
+
+    GeneratedRecipe STEEL_CORE = create(
+            IronsArtificeItems.STEEL_CORE.getId().getPath(), b -> {
+                repeat(b, CommonMetal.IRON.ingots, 8, b::require);
+                repeat(b, CommonMetal.IRON.plates, 2, b::require);
+                repeat(b, IronsArtificeItems.BULLET, 1, b::require);
+                return b.output(IronsArtificeItems.STEEL_CORE, 1);
+            }
+    );
+
+    GeneratedRecipe LEAD_CORE = create(
+            IronsArtificeItems.LEAD_CORE.getId().getPath(), b -> {
+                repeat(b, CommonMetal.IRON.ingots, 8, b::require);
+                repeat(b, AllItems.STURDY_SHEET, 2, b::require);
+                repeat(b, IronsArtificeItems.BULLET, 1, b::require);
+                return b.output(IronsArtificeItems.LEAD_CORE, 1);
+            }
+    );
+
+    GeneratedRecipe BLOODLETTING_TIP_MODIFIER = create(
+            IronsArtificeItems.BLOODLETTING_TIP_MODIFIER.getId().getPath(), b -> {
+                repeat(b, Items.GHAST_TEAR, 3, b::require);
+                repeat(b, AllItems.ROSE_QUARTZ, 4, b::require);
+                repeat(b, Items.DIAMOND, 3, b::require);
+                repeat(b, IronsArtificeItems.BULLET, 1, b::require);
+                return b.output(IronsArtificeItems.BLOODLETTING_TIP_MODIFIER, 1);
+            }
+    );
+
+    GeneratedRecipe MECHANICAL_REPEATER = create(
+            IronsArtificeItems.MECHANICAL_REPEATER.getId().getPath(), b -> {
+                repeat(b, CommonMetal.GOLD.plates, 6, b::require);
+                repeat(b, IronsArtificeItems.CLOCKWORK_COMPONENTS, 1, b::require);
+                repeat(b, Items.CHAIN, 2, b::require);
+                return b.output(IronsArtificeItems.MECHANICAL_REPEATER, 1);
+            }
+    );
+
+    GeneratedRecipe MECHANICAL_ACCELERATOR_MODIFIER = create(
+            IronsArtificeItems.MECHANICAL_ACCELERATOR_MODIFIER.getId().getPath(), b -> {
+                repeat(b, CommonMetal.COPPER.plates, 6, b::require);
+                repeat(b, IronsArtificeItems.SIMPLE_MECHANICAL_COMPONENTS, 1, b::require);
+                repeat(b, Items.CHAIN, 2, b::require);
+                return b.output(IronsArtificeItems.MECHANICAL_ACCELERATOR_MODIFIER, 1);
             }
     );
 

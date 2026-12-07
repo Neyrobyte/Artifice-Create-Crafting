@@ -1,5 +1,7 @@
 package nrb.artifice_create_crafting.datagen.recipes;
 
+import com.simibubi.create.AllItems;
+import com.simibubi.create.foundation.data.recipe.CommonMetal;
 import io.redspace.irons_artifice.IronsArtifice;
 import io.redspace.irons_artifice.registry.IronsArtificeItems;
 import net.minecraft.core.HolderLookup;
@@ -12,6 +14,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.CraftingBookCategory;
 import net.minecraft.world.item.crafting.Ingredient;
+import net.minecraft.world.item.crafting.ShapedRecipe;
 import net.minecraft.world.item.crafting.ShapelessRecipe;
 import net.neoforged.neoforge.common.Tags;
 import net.neoforged.neoforge.common.conditions.FalseCondition;
@@ -95,17 +98,66 @@ public class CraftingRecipesDataGen extends RecipeProvider {
                 .unlockedBy("has_gunpowder", has(Items.GUNPOWDER))
                 .save(output, recipeId(IronsArtificeItems.BLACKPOWDER).withSuffix("_manual_only"));
 
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, IronsArtificeItems.BULLET.get(), 1)
+                .requires(CommonMetal.COPPER.plates)
+                .requires(IronsArtificeItems.BLACKPOWDER, 2)
+                .unlockedBy("has_gunpowder", has(Items.GUNPOWDER))
+                .save(output, recipeId(IronsArtificeItems.BLACKPOWDER, "from_iron").withSuffix("_manual_only"));
+
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, IronsArtificeItems.BULLET.get(), 2)
+                .requires(CommonMetal.IRON.plates)
+                .requires(IronsArtificeItems.BLACKPOWDER, 2)
+                .unlockedBy("has_gunpowder", has(Items.GUNPOWDER))
+                .save(output, recipeId(IronsArtificeItems.BLACKPOWDER, "from_copper").withSuffix("_manual_only"));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, IronsArtificeItems.SCOPE_ATTACHMENT_MODIFIER.get())
+                .pattern("S")
+                .pattern("C")
+                .pattern("P")
+                .define('S', Items.SPYGLASS)
+                .define('C', IronsArtificeItems.SIMPLE_MECHANICAL_COMPONENTS)
+                .define('P', CommonMetal.COPPER.plates)
+                .unlockedBy("has_precursor", has(IronsArtificeItems.SIMPLE_MECHANICAL_COMPONENTS))
+                .save(output, recipeId(IronsArtificeItems.SCOPE_ATTACHMENT_MODIFIER));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, IronsArtificeItems.BAYONET_ATTACHMENT_MODIFIER.get())
+                .pattern("S")
+                .pattern("C")
+                .pattern("P")
+                .define('S', Items.IRON_SWORD)
+                .define('C', IronsArtificeItems.SIMPLE_MECHANICAL_COMPONENTS)
+                .define('P', CommonMetal.COPPER.plates)
+                .unlockedBy("has_precursor", has(IronsArtificeItems.SIMPLE_MECHANICAL_COMPONENTS))
+                .save(output, recipeId(IronsArtificeItems.BAYONET_ATTACHMENT_MODIFIER));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, IronsArtificeItems.SUPRESSOR_ATTACHMENT_MODIFIER.get())
+                .pattern("GGG")
+                .pattern(" CP")
+                .define('G', CommonMetal.GOLD.plates)
+                .define('C', IronsArtificeItems.CLOCKWORK_COMPONENTS)
+                .define('P', CommonMetal.COPPER.plates)
+                .unlockedBy("has_precursor", has(IronsArtificeItems.CLOCKWORK_COMPONENTS))
+                .save(output, recipeId(IronsArtificeItems.SUPRESSOR_ATTACHMENT_MODIFIER));
+
         // Delete all default recipes!
-//        for (String name : defaultRecipes) {
-//            output.withConditions(FalseCondition.INSTANCE).accept(
-//                    ResourceLocation.fromNamespaceAndPath(IronsArtifice.MODID, name),
-//                    placeholder,
-//                    null
-//            );
-//        }
+        for (String name : defaultRecipes) {
+            output.withConditions(FalseCondition.INSTANCE).accept(
+                    ResourceLocation.fromNamespaceAndPath(IronsArtifice.MODID, name),
+                    placeholder,
+                    null
+            );
+        }
     }
 
-    private static ResourceLocation recipeId(DeferredItem<Item> item) {
-        return ResourceLocation.fromNamespaceAndPath(ArtificeCreateCrafting.MODID, item.getId().getPath());
+    private static ResourceLocation recipeId(DeferredItem<? extends Item> item) {
+        return ResourceLocation.fromNamespaceAndPath(
+                ArtificeCreateCrafting.MODID, item.getId().getPath()
+        );
+    }
+
+    private static ResourceLocation recipeId(DeferredItem<? extends Item> item, String suffix) {
+        return ResourceLocation.fromNamespaceAndPath(
+                ArtificeCreateCrafting.MODID, item.getId().getPath() + "_" + suffix
+        );
     }
 }

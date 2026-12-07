@@ -1,7 +1,7 @@
 {
   "type": "create:sequenced_assembly",
   "ingredient": {
-    "tag": "c:plates/brass"
+    "tag": "c:plates/gold"
   },
   "results": [
     {
@@ -32,9 +32,14 @@
         {
           "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
         },
-        {
-          "tag": "c:nuggets/brass"
-        }
+        [
+          {
+            "tag": "c:gems/quartz"
+          },
+          {
+            "item": "create:rose_quartz"
+          }
+        ]
       ],
       "results": [
         {

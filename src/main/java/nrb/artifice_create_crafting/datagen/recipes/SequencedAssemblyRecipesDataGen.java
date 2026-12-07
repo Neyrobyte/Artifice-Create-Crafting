@@ -6,6 +6,7 @@ import com.simibubi.create.content.fluids.potion.PotionFluidHandler;
 import com.simibubi.create.content.fluids.transfer.FillingRecipe;
 import com.simibubi.create.content.kinetics.deployer.DeployerApplicationRecipe;
 import com.simibubi.create.api.data.recipe.SequencedAssemblyRecipeGen;
+import com.simibubi.create.content.kinetics.fan.processing.HauntingRecipe;
 import com.simibubi.create.content.kinetics.saw.CuttingRecipe;
 import com.simibubi.create.content.processing.sequenced.SequencedAssemblyRecipeBuilder;
 import com.simibubi.create.foundation.data.recipe.CommonMetal;
@@ -20,13 +21,12 @@ import net.minecraft.world.item.Items;
 
 import java.util.concurrent.CompletableFuture;
 import java.util.function.UnaryOperator;
+import java.util.stream.Stream;
 
 import io.redspace.irons_artifice.registry.IronsArtificeItems;
 import net.neoforged.neoforge.common.Tags;
 import net.neoforged.neoforge.common.conditions.ICondition;
-import net.neoforged.neoforge.common.crafting.IngredientType;
 import net.neoforged.neoforge.fluids.crafting.CompoundFluidIngredient;
-import net.neoforged.neoforge.fluids.crafting.DataComponentFluidIngredient;
 import net.neoforged.neoforge.fluids.crafting.FluidIngredient;
 import net.neoforged.neoforge.fluids.crafting.SizedFluidIngredient;
 import nrb.artifice_create_crafting.ArtificeCreateCrafting;
@@ -172,14 +172,17 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
     GeneratedRecipe VENOM_CAPSULE = create(
             IronsArtificeItems.VENOM_CAPSULE.getId().getPath(),
             b -> b
-                    .require(CommonMetal.BRASS.plates)
+                    .require(CommonMetal.GOLD.plates)
                     .transitionTo(ArtificeItems.INCOMPLETE_BLACKPOWDER_REVOLVER)
                     .addOutput(IronsArtificeItems.VENOM_CAPSULE, 100)
                     .loops(1)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(Items.GLASS_BOTTLE))
-//                    .addStep(DeployerApplicationRecipe::new, rb -> rb
-//                            .require(CommonMetal.BRASS.nuggets))
+                    .addStep(DeployerApplicationRecipe::new, rb -> rb
+                            .require(Ingredient.fromValues(Stream.of(
+                                    new Ingredient.TagValue(Tags.Items.GEMS_QUARTZ),
+                                    new Ingredient.ItemValue(AllItems.ROSE_QUARTZ.asStack())
+                            ))))
                     .addStep(FillingRecipe::new, rb -> rb
                             .require(
                                     new SizedFluidIngredient(CompoundFluidIngredient.of(
@@ -208,16 +211,16 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
     GeneratedRecipe BREACHING_SHELLSCATTERSHOT = create(
             IronsArtificeItems.BREACHING_SHELL.getId().getPath(),
             b -> b
-                    .require(CommonMetal.GOLD.plates)
+                    .require(Tags.Items.ORES_NETHERITE_SCRAP)
                     .transitionTo(ArtificeItems.INCOMPLETE_BLACKPOWDER_REVOLVER)
                     .addOutput(IronsArtificeItems.BREACHING_SHELL, 100)
-                    .loops(12)
+                    .loops(10)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(AllItems.STURDY_SHEET))
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(Items.FLINT))
-                    .addStep(DeployerApplicationRecipe::new, rb -> rb
-                            .require(AllItems.POWDERED_OBSIDIAN))
+//                    .addStep(DeployerApplicationRecipe::new, rb -> rb
+//                            .require(CommonMetal.IRON.ingots))
 
     );
 
@@ -232,9 +235,111 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
                             .require(Items.PAPER))
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(Items.WIND_CHARGE))
-                    .addStep(DeployerApplicationRecipe::new, rb -> rb
-                            .require(Tags.Items.STRINGS))
+//                    .addStep(DeployerApplicationRecipe::new, rb -> rb
+//                            .require(Tags.Items.STRINGS))
 
+    );
+
+    GeneratedRecipe SINGULARITY_CHARGE_MODIFIER = create(
+            IronsArtificeItems.SINGULARITY_CHARGE_MODIFIER.getId().getPath(),
+            b -> b
+                    .require(IronsArtificeItems.BULLET)
+                    .transitionTo(ArtificeItems.INCOMPLETE_BLACKPOWDER_REVOLVER)
+                    .addOutput(IronsArtificeItems.SINGULARITY_CHARGE_MODIFIER, 100)
+                    .loops(3)
+                    .addStep(DeployerApplicationRecipe::new, rb -> rb
+                            .require(Items.END_CRYSTAL))
+                    .addStep(DeployerApplicationRecipe::new, rb -> rb
+                            .require(Items.AMETHYST_SHARD))
+                    .addStep(DeployerApplicationRecipe::new, rb -> rb
+                            .require(CommonMetal.COPPER.plates))
+    );
+
+    GeneratedRecipe HAIR_TRIGGER = create(
+            IronsArtificeItems.HAIR_TRIGGER.getId().getPath(),
+            b -> b
+                    .require(CommonMetal.COPPER.plates)
+                    .transitionTo(ArtificeItems.INCOMPLETE_BLACKPOWDER_REVOLVER)
+                    .addOutput(IronsArtificeItems.HAIR_TRIGGER, 100)
+                    .loops(5)
+                    .addStep(DeployerApplicationRecipe::new, rb -> rb
+                            .require(IronsArtificeItems.SIMPLE_MECHANICAL_COMPONENTS))
+                    .addStep(DeployerApplicationRecipe::new, rb -> rb
+                            .require(CommonMetal.COPPER.nuggets))
+                    .addStep(CuttingRecipe::new, rb -> rb)
+    );
+
+    GeneratedRecipe GAS_VENT = create(
+            IronsArtificeItems.GAS_VENT.getId().getPath(),
+            b -> b
+                    .require(CommonMetal.COPPER.plates)
+                    .transitionTo(ArtificeItems.INCOMPLETE_BLACKPOWDER_REVOLVER)
+                    .addOutput(IronsArtificeItems.GAS_VENT, 100)
+                    .loops(5)
+                    .addStep(DeployerApplicationRecipe::new, rb -> rb
+                            .require(IronsArtificeItems.SIMPLE_MECHANICAL_COMPONENTS))
+                    .addStep(DeployerApplicationRecipe::new, rb -> rb
+                            .require(CommonMetal.COPPER.plates))
+                    .addStep(CuttingRecipe::new, rb -> rb)
+    );
+
+    GeneratedRecipe GUN_OIL = create(
+            IronsArtificeItems.GUN_OIL.getId().getPath(),
+            b -> b
+                    .require(Items.GLASS_BOTTLE)
+                    .transitionTo(ArtificeItems.INCOMPLETE_BLACKPOWDER_REVOLVER)
+                    .addOutput(IronsArtificeItems.GUN_OIL, 100)
+                    .loops(3)
+                    .addStep(DeployerApplicationRecipe::new, rb -> rb
+                            .require(IronsArtificeItems.SIMPLE_MECHANICAL_COMPONENTS))
+                    .addStep(DeployerApplicationRecipe::new, rb -> rb
+                            .require(Items.REDSTONE))
+                    .addStep(FillingRecipe::new, rb -> rb
+                            .require(
+                                    new SizedFluidIngredient(CompoundFluidIngredient.of(
+                                            FluidIngredient.tag(Tags.Fluids.HONEY)
+                                    ), 250)))
+    );
+
+    GeneratedRecipe SOULFIRE_COIN = create(
+            IronsArtificeItems.SOULFIRE_COIN.getId().getPath(),
+            b -> b
+                    .require(Items.NETHERITE_SCRAP)
+                    .transitionTo(ArtificeItems.INCOMPLETE_BLACKPOWDER_REVOLVER)
+                    .addOutput(IronsArtificeItems.SOULFIRE_COIN, 100)
+                    .loops(1)
+//                    .addStep(DeployerApplicationRecipe::new, rb -> rb
+//                            .require(Items.NETHERITE_SCRAP))
+                    .addStep(DeployerApplicationRecipe::new, rb -> rb
+                            .require(Items.ECHO_SHARD))
+                    .addStep(HauntingRecipe::new, rb -> rb)
+                    .addStep(PressingRecipe::new, rb -> rb)
+    );
+
+    GeneratedRecipe BUFFER_SPRING = create(
+            IronsArtificeItems.BUFFER_SPRING.getId().getPath(),
+            b -> b
+                    .require(CommonMetal.IRON.plates)
+                    .transitionTo(ArtificeItems.INCOMPLETE_BLACKPOWDER_REVOLVER)
+                    .addOutput(IronsArtificeItems.BUFFER_SPRING, 100)
+                    .loops(6)
+                    .addStep(DeployerApplicationRecipe::new, rb -> rb
+                            .require(CommonMetal.IRON.plates))
+                    .addStep(CuttingRecipe::new, rb -> rb)
+                    .addStep(PressingRecipe::new, rb -> rb)
+    );
+
+    GeneratedRecipe BULLET_BOX = create(
+            IronsArtificeItems.BULLET_BOX.getId().getPath(),
+            b -> b
+                    .require(CommonMetal.GOLD.plates)
+                    .transitionTo(ArtificeItems.INCOMPLETE_BLACKPOWDER_REVOLVER)
+                    .addOutput(IronsArtificeItems.BULLET_BOX, 100)
+                    .loops(6)
+                    .addStep(DeployerApplicationRecipe::new, rb -> rb
+                            .require(CommonMetal.GOLD.plates))
+                    .addStep(CuttingRecipe::new, rb -> rb)
+                    .addStep(PressingRecipe::new, rb -> rb)
     );
 
 // TODO: probably delete

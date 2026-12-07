@@ -1,2 +1,5 @@
-// 1.21.1	2026-12-05T23:17:44.6208394	artifice_create_crafting's processing recipes: mixing
+// 1.21.1	2026-12-06T23:41:03.6369369	artifice_create_crafting's processing recipes: mixing
+1d790f2d8fd3b68b6838abc7097ad7c3fc0d47ca data/artifice_create_crafting/recipe/mixing/antigravity_powder_modifier.json
 737eae2163b64d3786b2975a2b5780414e16a2ce data/artifice_create_crafting/recipe/mixing/blackpowder.json
+4248c1ba501056ef76bd1250445bbceca9530817 data/artifice_create_crafting/recipe/mixing/overcharged_powder_modifier.json
+5d86cc5c8c13b19c0adfcf5af45bb95bbe4000bd data/artifice_create_crafting/recipe/mixing/seeking_powder_modifier.json
