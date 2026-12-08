@@ -23,7 +23,7 @@
       "type": "create:deploying",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "item": "artifice_create_crafting:incomplete_clockwork_rifle"
         },
         {
           "tag": "minecraft:logs"
@@ -31,7 +31,7 @@
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "id": "artifice_create_crafting:incomplete_clockwork_rifle"
         }
       ]
     },
@@ -39,7 +39,7 @@
       "type": "create:deploying",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "item": "artifice_create_crafting:incomplete_clockwork_rifle"
         },
         {
           "item": "minecraft:netherite_scrap"
@@ -47,7 +47,7 @@
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "id": "artifice_create_crafting:incomplete_clockwork_rifle"
         }
       ]
     },
@@ -55,7 +55,7 @@
       "type": "create:deploying",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "item": "artifice_create_crafting:incomplete_clockwork_rifle"
         },
         {
           "item": "irons_artifice:clockwork_components"
@@ -63,7 +63,7 @@
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "id": "artifice_create_crafting:incomplete_clockwork_rifle"
         }
       ]
     },
@@ -71,7 +71,7 @@
       "type": "create:deploying",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "item": "artifice_create_crafting:incomplete_clockwork_rifle"
         },
         {
           "item": "create:brass_ingot"
@@ -79,7 +79,7 @@
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "id": "artifice_create_crafting:incomplete_clockwork_rifle"
         }
       ]
     },
@@ -87,7 +87,7 @@
       "type": "create:deploying",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "item": "artifice_create_crafting:incomplete_clockwork_rifle"
         },
         {
           "tag": "c:plates/gold"
@@ -95,7 +95,7 @@
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "id": "artifice_create_crafting:incomplete_clockwork_rifle"
         }
       ]
     },
@@ -103,17 +103,17 @@
       "type": "create:cutting",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "item": "artifice_create_crafting:incomplete_clockwork_rifle"
         }
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "id": "artifice_create_crafting:incomplete_clockwork_rifle"
         }
       ]
     }
   ],
   "transitional_item": {
-    "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+    "id": "artifice_create_crafting:incomplete_clockwork_rifle"
   }
 }

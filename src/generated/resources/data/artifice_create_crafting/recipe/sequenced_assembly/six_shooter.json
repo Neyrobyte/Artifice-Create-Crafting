@@ -19,7 +19,7 @@
       "type": "create:deploying",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "item": "artifice_create_crafting:incomplete_six_shooter"
         },
         {
           "tag": "minecraft:logs"
@@ -27,7 +27,7 @@
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "id": "artifice_create_crafting:incomplete_six_shooter"
         }
       ]
     },
@@ -35,7 +35,7 @@
       "type": "create:deploying",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "item": "artifice_create_crafting:incomplete_six_shooter"
         },
         {
           "item": "create:sturdy_sheet"
@@ -43,7 +43,7 @@
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "id": "artifice_create_crafting:incomplete_six_shooter"
         }
       ]
     },
@@ -51,7 +51,7 @@
       "type": "create:deploying",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "item": "artifice_create_crafting:incomplete_six_shooter"
         },
         {
           "item": "irons_artifice:mechanical_components"
@@ -59,7 +59,7 @@
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "id": "artifice_create_crafting:incomplete_six_shooter"
         }
       ]
     },
@@ -67,7 +67,7 @@
       "type": "create:deploying",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "item": "artifice_create_crafting:incomplete_six_shooter"
         },
         {
           "item": "create:andesite_alloy"
@@ -75,7 +75,7 @@
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "id": "artifice_create_crafting:incomplete_six_shooter"
         }
       ]
     },
@@ -83,7 +83,7 @@
       "type": "create:deploying",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "item": "artifice_create_crafting:incomplete_six_shooter"
         },
         {
           "item": "create:zinc_ingot"
@@ -91,7 +91,7 @@
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "id": "artifice_create_crafting:incomplete_six_shooter"
         }
       ]
     },
@@ -99,17 +99,17 @@
       "type": "create:cutting",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "item": "artifice_create_crafting:incomplete_six_shooter"
         }
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "id": "artifice_create_crafting:incomplete_six_shooter"
         }
       ]
     }
   ],
   "transitional_item": {
-    "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+    "id": "artifice_create_crafting:incomplete_six_shooter"
   }
 }

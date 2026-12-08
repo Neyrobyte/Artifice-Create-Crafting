@@ -3,6 +3,7 @@
   "ingredient": {
     "item": "minecraft:netherite_scrap"
   },
+  "loops": 3,
   "results": [
     {
       "chance": 100.0,

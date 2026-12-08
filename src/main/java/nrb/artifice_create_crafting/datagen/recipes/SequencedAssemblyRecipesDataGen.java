@@ -108,7 +108,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
             IronsArtificeItems.SIX_SHOOTER.getId().getPath(),
             b -> b
                     .require(AllItems.PRECISION_MECHANISM)
-                    .transitionTo(ArtificeItems.INCOMPLETE_BLACKPOWDER_REVOLVER)
+                    .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
                     .addOutput(IronsArtificeItems.SIX_SHOOTER, 90)
                     .addOutput(AllItems.ZINC_INGOT, 10)
                     .loops(3)
@@ -129,7 +129,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
             IronsArtificeItems.ARQUEBUS.getId().getPath(),
             b -> b
                     .require(AllItems.PRECISION_MECHANISM)
-                    .transitionTo(ArtificeItems.INCOMPLETE_BLACKPOWDER_REVOLVER)
+                    .transitionTo(ArtificeItems.INCOMPLETE_ARQUEBUS)
                     .addOutput(IronsArtificeItems.ARQUEBUS, 80)
                     .addOutput(AllItems.IRON_SHEET, 15)
                     .addOutput(AllItems.ANDESITE_ALLOY, 5)
@@ -137,7 +137,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(Ingredient.of(ItemTags.LOGS)))
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
-                            .require(Items.NETHERITE_SCRAP))
+                            .require(AllItems.STURDY_SHEET))
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(IronsArtificeItems.CLOCKWORK_COMPONENTS))
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
@@ -151,7 +151,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
             IronsArtificeItems.CLOCKWORK_RIFLE.getId().getPath(),
             b -> b
                     .require(AllItems.PRECISION_MECHANISM)
-                    .transitionTo(ArtificeItems.INCOMPLETE_BLACKPOWDER_REVOLVER)
+                    .transitionTo(ArtificeItems.INCOMPLETE_CLOCKWORK_RIFLE)
                     .addOutput(IronsArtificeItems.CLOCKWORK_RIFLE, 70)
                     .addOutput(AllItems.GOLDEN_SHEET, 20)
                     .addOutput(Items.NETHERITE_SCRAP, 10)
@@ -201,8 +201,6 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
                     .loops(8)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(AllItems.CARDBOARD))
-                    .addStep(DeployerApplicationRecipe::new, rb -> rb
-                            .require(IronsArtificeItems.BULLET))
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(CommonMetal.IRON.nuggets))
 
@@ -301,21 +299,6 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
                                     ), 250)))
     );
 
-    GeneratedRecipe SOULFIRE_COIN = create(
-            IronsArtificeItems.SOULFIRE_COIN.getId().getPath(),
-            b -> b
-                    .require(Items.NETHERITE_SCRAP)
-                    .transitionTo(ArtificeItems.INCOMPLETE_BLACKPOWDER_REVOLVER)
-                    .addOutput(IronsArtificeItems.SOULFIRE_COIN, 100)
-                    .loops(1)
-//                    .addStep(DeployerApplicationRecipe::new, rb -> rb
-//                            .require(Items.NETHERITE_SCRAP))
-                    .addStep(DeployerApplicationRecipe::new, rb -> rb
-                            .require(Items.ECHO_SHARD))
-                    .addStep(HauntingRecipe::new, rb -> rb)
-                    .addStep(PressingRecipe::new, rb -> rb)
-    );
-
     GeneratedRecipe BUFFER_SPRING = create(
             IronsArtificeItems.BUFFER_SPRING.getId().getPath(),
             b -> b
@@ -339,6 +322,19 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(CommonMetal.GOLD.plates))
                     .addStep(CuttingRecipe::new, rb -> rb)
+                    .addStep(PressingRecipe::new, rb -> rb)
+    );
+
+    GeneratedRecipe SOULFIRE_COIN = create(
+            IronsArtificeItems.SOULFIRE_COIN.getId().getPath(),
+            b -> b
+                    .require(Items.NETHERITE_SCRAP)
+                    .transitionTo(ArtificeItems.INCOMPLETE_BLACKPOWDER_REVOLVER)
+                    .addOutput(IronsArtificeItems.SOULFIRE_COIN, 100)
+                    .loops(3)
+                    .addStep(DeployerApplicationRecipe::new, rb -> rb
+                            .require(Items.ECHO_SHARD))
+                    .addStep(HauntingRecipe::new, rb -> rb)
                     .addStep(PressingRecipe::new, rb -> rb)
     );
 

@@ -1,5 +1,7 @@
-// 1.21.1	2026-12-05T23:17:44.6258388	Item Models: artifice_create_crafting
+// 1.21.1	2026-12-08T03:23:42.8780485	Item Models: artifice_create_crafting
+0ca40965e1798f1d7ec0e32ff1640398f81bff2e assets/artifice_create_crafting/models/item/incomplete_arquebus.json
 cd2df300bd569806dc963d358e44f3755d763377 assets/artifice_create_crafting/models/item/incomplete_clockwork_components.json
+48c75482f476b6b40971ce4e3559666fda9d1ece assets/artifice_create_crafting/models/item/incomplete_clockwork_rifle.json
 4a9624256519d4aca1d20a3dda4cebf70a094c6e assets/artifice_create_crafting/models/item/incomplete_mechanical_components.json
 9c71cad79177f086de0f3dd9d395331d96c840cf assets/artifice_create_crafting/models/item/incomplete_simple_mechanical_components.json
-5598fe01e9ff7ee4548ca9083e7fa6d49d271983 assets/artifice_create_crafting/models/item/test_item.json
+a68e110c432c22bf175bdc3294af8d76b1bdf042 assets/artifice_create_crafting/models/item/incomplete_six_shooter.json
