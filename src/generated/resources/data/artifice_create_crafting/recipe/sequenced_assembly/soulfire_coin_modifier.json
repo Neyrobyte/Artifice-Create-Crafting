@@ -15,7 +15,7 @@
       "type": "create:deploying",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "item": "artifice_create_crafting:incomplete_six_shooter"
         },
         {
           "item": "minecraft:echo_shard"
@@ -23,7 +23,7 @@
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "id": "artifice_create_crafting:incomplete_six_shooter"
         }
       ]
     },
@@ -31,12 +31,12 @@
       "type": "create:haunting",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "item": "artifice_create_crafting:incomplete_six_shooter"
         }
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "id": "artifice_create_crafting:incomplete_six_shooter"
         }
       ]
     },
@@ -44,17 +44,17 @@
       "type": "create:pressing",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "item": "artifice_create_crafting:incomplete_six_shooter"
         }
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "id": "artifice_create_crafting:incomplete_six_shooter"
         }
       ]
     }
   ],
   "transitional_item": {
-    "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+    "id": "artifice_create_crafting:incomplete_six_shooter"
   }
 }

@@ -22,9 +22,7 @@ public abstract class HauntingRecipeMixin implements IAssemblyRecipe {
 
     @Override
     public Component getDescriptionForAssembly() {
-        return Component.translatable(
-                "recipe.artifice_create_crafting.assembly.haunting"
-        );
+        return Component.translatable("recipe.artifice_create_crafting.assembly.haunting");
     }
 
     @Override

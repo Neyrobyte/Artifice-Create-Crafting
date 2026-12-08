@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "artifice_create_crafting:item/incomplete_clockwork_rifle"
-  }
-}

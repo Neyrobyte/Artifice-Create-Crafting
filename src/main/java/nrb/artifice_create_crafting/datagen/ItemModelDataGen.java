@@ -7,6 +7,10 @@ import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import nrb.artifice_create_crafting.ArtificeCreateCrafting;
 import nrb.artifice_create_crafting.registry.ArtificeItems;
 
+import java.util.Arrays;
+
+import static nrb.artifice_create_crafting.ArtificeCreateClient.defaultGuns;
+
 public class ItemModelDataGen extends net.neoforged.neoforge.client.model.generators.ItemModelProvider {
 
     public ItemModelDataGen(PackOutput output, ExistingFileHelper existingFileHelper) {
@@ -17,7 +21,7 @@ public class ItemModelDataGen extends net.neoforged.neoforge.client.model.genera
     protected void registerModels() {
         for (var item : ArtificeItems.ITEMS.getEntries()) {
             ResourceLocation id = item.getId();
-            if (id == null || id.getPath().equals("incomplete_blackpowder_revolver")) {
+            if (Arrays.asList(defaultGuns).contains(id.getPath())) {
                 continue;
             }
             generateTemplatedItem(id, id.withPrefix("item/"));

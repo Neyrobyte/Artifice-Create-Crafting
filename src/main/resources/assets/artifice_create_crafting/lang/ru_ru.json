@@ -2,6 +2,10 @@
   "modmenu.nameTranslation.artifice_create_crafting": "Artifice Create Crafting",
   "item.artifice_create_crafting.incomplete_simple_mechanical_components": "Незавершенные простые механические компоненты",
   "item.artifice_create_crafting.incomplete_mechanical_components": "Незавершенные механические компоненты",
+  "item.artifice_create_crafting.incomplete_clockwork_components": "Незавершенные заводные компоненты",
   "item.artifice_create_crafting.incomplete_blackpowder_revolver": "Незавершенный чёрнопороховой револьвер",
+  "item.artifice_create_crafting.incomplete_six_shooter": "Незавершенный шестизарядник",
+  "item.artifice_create_crafting.incomplete_arquebus": "Незавершенная аркебуза",
+  "item.artifice_create_crafting.incomplete_clockwork_rifle": "Незавершенная заводная винтовка",
   "recipe.artifice_create_crafting.assembly.haunting": "Призрачное наполнение"
 }

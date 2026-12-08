@@ -173,7 +173,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
             IronsArtificeItems.VENOM_CAPSULE.getId().getPath(),
             b -> b
                     .require(CommonMetal.GOLD.plates)
-                    .transitionTo(ArtificeItems.INCOMPLETE_BLACKPOWDER_REVOLVER)
+                    .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
                     .addOutput(IronsArtificeItems.VENOM_CAPSULE, 100)
                     .loops(1)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
@@ -196,7 +196,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
             IronsArtificeItems.SCATTERSHOT.getId().getPath(),
             b -> b
                     .require(CommonMetal.GOLD.plates)
-                    .transitionTo(ArtificeItems.INCOMPLETE_BLACKPOWDER_REVOLVER)
+                    .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
                     .addOutput(IronsArtificeItems.SCATTERSHOT, 100)
                     .loops(8)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
@@ -210,7 +210,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
             IronsArtificeItems.BREACHING_SHELL.getId().getPath(),
             b -> b
                     .require(Tags.Items.ORES_NETHERITE_SCRAP)
-                    .transitionTo(ArtificeItems.INCOMPLETE_BLACKPOWDER_REVOLVER)
+                    .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
                     .addOutput(IronsArtificeItems.BREACHING_SHELL, 100)
                     .loops(10)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
@@ -226,7 +226,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
             IronsArtificeItems.WIND_CHAMBER.getId().getPath(),
             b -> b
                     .require(CommonMetal.COPPER.plates)
-                    .transitionTo(ArtificeItems.INCOMPLETE_BLACKPOWDER_REVOLVER)
+                    .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
                     .addOutput(IronsArtificeItems.WIND_CHAMBER, 100)
                     .loops(6)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
@@ -242,7 +242,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
             IronsArtificeItems.SINGULARITY_CHARGE_MODIFIER.getId().getPath(),
             b -> b
                     .require(IronsArtificeItems.BULLET)
-                    .transitionTo(ArtificeItems.INCOMPLETE_BLACKPOWDER_REVOLVER)
+                    .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
                     .addOutput(IronsArtificeItems.SINGULARITY_CHARGE_MODIFIER, 100)
                     .loops(3)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
@@ -257,7 +257,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
             IronsArtificeItems.HAIR_TRIGGER.getId().getPath(),
             b -> b
                     .require(CommonMetal.COPPER.plates)
-                    .transitionTo(ArtificeItems.INCOMPLETE_BLACKPOWDER_REVOLVER)
+                    .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
                     .addOutput(IronsArtificeItems.HAIR_TRIGGER, 100)
                     .loops(5)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
@@ -271,7 +271,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
             IronsArtificeItems.GAS_VENT.getId().getPath(),
             b -> b
                     .require(CommonMetal.COPPER.plates)
-                    .transitionTo(ArtificeItems.INCOMPLETE_BLACKPOWDER_REVOLVER)
+                    .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
                     .addOutput(IronsArtificeItems.GAS_VENT, 100)
                     .loops(5)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
@@ -285,7 +285,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
             IronsArtificeItems.GUN_OIL.getId().getPath(),
             b -> b
                     .require(Items.GLASS_BOTTLE)
-                    .transitionTo(ArtificeItems.INCOMPLETE_BLACKPOWDER_REVOLVER)
+                    .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
                     .addOutput(IronsArtificeItems.GUN_OIL, 100)
                     .loops(3)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
@@ -303,7 +303,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
             IronsArtificeItems.BUFFER_SPRING.getId().getPath(),
             b -> b
                     .require(CommonMetal.IRON.plates)
-                    .transitionTo(ArtificeItems.INCOMPLETE_BLACKPOWDER_REVOLVER)
+                    .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
                     .addOutput(IronsArtificeItems.BUFFER_SPRING, 100)
                     .loops(6)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
@@ -316,7 +316,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
             IronsArtificeItems.BULLET_BOX.getId().getPath(),
             b -> b
                     .require(CommonMetal.GOLD.plates)
-                    .transitionTo(ArtificeItems.INCOMPLETE_BLACKPOWDER_REVOLVER)
+                    .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
                     .addOutput(IronsArtificeItems.BULLET_BOX, 100)
                     .loops(6)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
@@ -329,7 +329,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
             IronsArtificeItems.SOULFIRE_COIN.getId().getPath(),
             b -> b
                     .require(Items.NETHERITE_SCRAP)
-                    .transitionTo(ArtificeItems.INCOMPLETE_BLACKPOWDER_REVOLVER)
+                    .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
                     .addOutput(IronsArtificeItems.SOULFIRE_COIN, 100)
                     .loops(3)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
@@ -344,7 +344,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
             "blackpowder_revolver_compacting",
             b -> b
                     .require(AllItems.PRECISION_MECHANISM)
-                    .transitionTo(ArtificeItems.INCOMPLETE_BLACKPOWDER_REVOLVER)
+                    .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
                     .addOutput(IronsArtificeItems.BLACKPOWDER_REVOLVER, 80)
                     .addOutput(AllItems.IRON_SHEET, 10)
                     .addOutput(Blocks.IRON_BARS, 10)

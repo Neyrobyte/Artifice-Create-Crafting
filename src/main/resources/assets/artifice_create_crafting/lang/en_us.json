@@ -2,6 +2,10 @@
   "modmenu.nameTranslation.artifice_create_crafting": "Artifice Create Crafting",
   "item.artifice_create_crafting.incomplete_simple_mechanical_components": "Incomplete simple mechanical components",
   "item.artifice_create_crafting.incomplete_mechanical_components": "Incomplete mechanical components",
+  "item.artifice_create_crafting.incomplete_clockwork_components": "Incomplete clockwork components",
   "item.artifice_create_crafting.incomplete_blackpowder_revolver": "Incomplete blackpowder revolver",
+  "item.artifice_create_crafting.incomplete_six_shooter": "Incomplete six shooter",
+  "item.artifice_create_crafting.incomplete_arquebus": "Incomplete arquebus",
+  "item.artifice_create_crafting.incomplete_clockwork_rifle": "Incomplete clockwork rifle",
   "recipe.artifice_create_crafting.assembly.haunting": "Haunting"
 }

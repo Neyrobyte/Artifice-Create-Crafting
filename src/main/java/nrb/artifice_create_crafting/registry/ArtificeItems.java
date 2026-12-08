@@ -26,10 +26,10 @@ public final class ArtificeItems {
 
     // ===========
     // Guns
-    public static final DeferredItem<IncompleteItem> INCOMPLETE_BLACKPOWDER_REVOLVER = ITEMS.register(
-            "incomplete_blackpowder_revolver",
-            () -> new IncompleteItem(new Item.Properties())
-    );
+//    public static final DeferredItem<IncompleteItem> INCOMPLETE_BLACKPOWDER_REVOLVER = ITEMS.register(
+//            "incomplete_blackpowder_revolver",
+//            () -> new IncompleteItem(new Item.Properties())
+//    );
 
     public static final DeferredItem<IncompleteItem> INCOMPLETE_SIX_SHOOTER = ITEMS.register(
             "incomplete_six_shooter",

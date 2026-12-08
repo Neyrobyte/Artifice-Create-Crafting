@@ -4,7 +4,6 @@ import com.simibubi.create.content.processing.sequenced.SequencedAssemblyItem;
 
 import java.util.function.Consumer;
 
-import io.redspace.irons_artifice.IronsArtifice;
 import io.redspace.irons_artifice.registry.IronsArtificeItems;
 import net.minecraft.client.renderer.BlockEntityWithoutLevelRenderer;
 import nrb.artifice_create_crafting.ArtificeCreateCrafting;
@@ -16,6 +15,9 @@ import software.bernie.geckolib.animatable.instance.AnimatableInstanceCache;
 import software.bernie.geckolib.animation.AnimatableManager;
 import software.bernie.geckolib.renderer.GeoItemRenderer;
 import software.bernie.geckolib.util.GeckoLibUtil;
+
+import static nrb.artifice_create_crafting.ArtificeCreateClient.defaultGuns;
+import static nrb.artifice_create_crafting.ArtificeCreateClient.guns;
 
 public class IncompleteItem extends SequencedAssemblyItem implements GeoItem {
     private final AnimatableInstanceCache cache = GeckoLibUtil.createInstanceCache(this);
@@ -32,7 +34,11 @@ public class IncompleteItem extends SequencedAssemblyItem implements GeoItem {
             @Override
             public BlockEntityWithoutLevelRenderer getGeoItemRenderer() {
                 if (this.renderer == null) {
-                    this.renderer = new IncompleteGunRenderer();
+                    for (int i = 0; i < guns.length; i++) {
+                        this.renderer = new IncompleteGunRenderer(guns[i], defaultGuns[i]);
+                        System.out.println(guns[i]);
+                        System.out.println(defaultGuns[i]);
+                    }
                 }
                 return this.renderer;
             }
@@ -49,12 +55,12 @@ public class IncompleteItem extends SequencedAssemblyItem implements GeoItem {
     }
 
     public static class IncompleteGunRenderer extends GeoItemRenderer<IncompleteItem> {
-        public IncompleteGunRenderer() {
+        public IncompleteGunRenderer(String gunItem, String defaultGunItem) {
             super(new GeoModel<IncompleteItem>(
-                    ArtificeCreateCrafting.MODID,
-                    ArtificeItems.INCOMPLETE_BLACKPOWDER_REVOLVER.getId().getPath(),
-                    IronsArtificeItems.BLACKPOWDER_REVOLVER.getId().getPath()
+                    gunItem,
+                    defaultGunItem
             ));
+
         }
     }
 }

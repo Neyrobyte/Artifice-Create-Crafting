@@ -15,7 +15,7 @@
       "type": "create:deploying",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "item": "artifice_create_crafting:incomplete_six_shooter"
         },
         {
           "item": "create:cardboard"
@@ -23,7 +23,7 @@
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "id": "artifice_create_crafting:incomplete_six_shooter"
         }
       ]
     },
@@ -31,7 +31,7 @@
       "type": "create:deploying",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "item": "artifice_create_crafting:incomplete_six_shooter"
         },
         {
           "tag": "c:nuggets/iron"
@@ -39,12 +39,12 @@
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+          "id": "artifice_create_crafting:incomplete_six_shooter"
         }
       ]
     }
   ],
   "transitional_item": {
-    "id": "artifice_create_crafting:incomplete_blackpowder_revolver"
+    "id": "artifice_create_crafting:incomplete_six_shooter"
   }
 }
