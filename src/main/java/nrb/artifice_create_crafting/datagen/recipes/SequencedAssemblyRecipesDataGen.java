@@ -115,7 +115,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(Ingredient.of(ItemTags.LOGS)))
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
-                            .require(AllItems.STURDY_SHEET))
+                            .require(CommonMetal.IRON.plates))
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(IronsArtificeItems.MECHANICAL_COMPONENTS))
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
@@ -209,16 +209,14 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
     GeneratedRecipe BREACHING_SHELLSCATTERSHOT = create(
             IronsArtificeItems.BREACHING_SHELL.getId().getPath(),
             b -> b
-                    .require(Tags.Items.ORES_NETHERITE_SCRAP)
+                    .require(CommonMetal.GOLD.plates)
                     .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
                     .addOutput(IronsArtificeItems.BREACHING_SHELL, 100)
-                    .loops(10)
+                    .loops(8)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(AllItems.STURDY_SHEET))
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(Items.FLINT))
-//                    .addStep(DeployerApplicationRecipe::new, rb -> rb
-//                            .require(CommonMetal.IRON.ingots))
 
     );
 
@@ -228,13 +226,11 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
                     .require(CommonMetal.COPPER.plates)
                     .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
                     .addOutput(IronsArtificeItems.WIND_CHAMBER, 100)
-                    .loops(6)
+                    .loops(8)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(Items.PAPER))
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(Items.WIND_CHARGE))
-//                    .addStep(DeployerApplicationRecipe::new, rb -> rb
-//                            .require(Tags.Items.STRINGS))
 
     );
 

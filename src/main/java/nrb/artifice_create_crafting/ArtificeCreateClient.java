@@ -1,27 +1,11 @@
 package nrb.artifice_create_crafting;
 
-import io.redspace.irons_artifice.registry.IronsArtificeItems;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.fml.common.Mod;
-import nrb.artifice_create_crafting.registry.ArtificeItems;
 
 @Mod(value = ArtificeCreateCrafting.MODID, dist = Dist.CLIENT)
 //@EventBusSubscriber(modid = ArtificeCreateCrafting.MODID, value = Dist.CLIENT)
 public class ArtificeCreateClient {
-
-
-
-//    public static final String[] incompleteGuns = {
-//            ArtificeItems.INCOMPLETE_SIX_SHOOTER.getId().getPath(),
-//            ArtificeItems.INCOMPLETE_ARQUEBUS.getId().getPath(),
-//            ArtificeItems.INCOMPLETE_CLOCKWORK_RIFLE.getId().getPath()
-//    };
-//    public static final String[] defaultGuns = {
-//            IronsArtificeItems.SIX_SHOOTER.getId().getPath(),
-//            IronsArtificeItems.ARQUEBUS.getId().getPath(),
-//            IronsArtificeItems.CLOCKWORK_RIFLE.getId().getPath()
-//    };
-
 
 
     // java.lang.IllegalArgumentException

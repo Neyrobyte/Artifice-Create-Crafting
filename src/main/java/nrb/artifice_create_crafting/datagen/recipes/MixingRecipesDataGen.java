@@ -1,7 +1,6 @@
 package nrb.artifice_create_crafting.datagen.recipes;
 
 import java.util.concurrent.CompletableFuture;
-import java.util.function.Consumer;
 
 import com.simibubi.create.AllItems;
 import com.simibubi.create.api.data.recipe.MixingRecipeGen;
@@ -12,6 +11,8 @@ import net.minecraft.data.PackOutput;
 import net.minecraft.world.item.Items;
 import net.neoforged.neoforge.common.Tags;
 import nrb.artifice_create_crafting.ArtificeCreateCrafting;
+
+import static nrb.artifice_create_crafting.datagen.recipes.Utils.repeat;
 
 @SuppressWarnings("unused")
 public final class MixingRecipesDataGen extends MixingRecipeGen {
@@ -66,10 +67,4 @@ public final class MixingRecipesDataGen extends MixingRecipeGen {
      * @param requireFn действие над элементом (например, {@code b::require})
      * @return тот же {@code builder} для чейнинга
      */
-    private static <B, T> B repeat(B builder, T entry, int times, Consumer<T> requireFn) {
-        for (int i = 0; i < times; i++) {
-            requireFn.accept(entry);
-        }
-        return builder;
-    }
 }

@@ -21,13 +21,27 @@ public class ItemModelDataGen extends net.neoforged.neoforge.client.model.genera
             ArtificeItems.INCOMPLETE_CLOCKWORK_RIFLE.getId().getPath()
     };
 
+//    WARN: when adding a new incomplete gun item, necessary to add manually transformation type for every gun item!
+//     otherwise it falls back to gun_display
+
+    /**
+     * Registration item models and gun models
+     *
+     * @see ArtificeItems
+     */
     @Override
     protected void registerModels() {
         for (var item : ArtificeItems.ITEMS.getEntries()) {
             ResourceLocation id = item.getId();
             if (Arrays.asList(excludeItems).contains(id.getPath())) {
+                String parent = switch (id.getPath()) {
+                    case "incomplete_six_shooter" -> "irons_artifice:item/pistol_display";
+
+                    default -> "irons_artifice:item/gun_display";
+                };
+
                 getBuilder(id.toString())
-                        .parent(new ModelFile.UncheckedModelFile("builtin/entity"));
+                        .parent(new ModelFile.UncheckedModelFile(parent));
             } else {
                 generateTemplatedItem(id, id.withPrefix("item/"));
             }

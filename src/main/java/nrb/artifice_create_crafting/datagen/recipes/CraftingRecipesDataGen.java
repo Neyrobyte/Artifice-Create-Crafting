@@ -14,13 +14,16 @@ import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.CraftingBookCategory;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.crafting.ShapelessRecipe;
+import net.minecraft.world.level.ItemLike;
 import net.neoforged.neoforge.common.Tags;
 import net.neoforged.neoforge.common.conditions.FalseCondition;
 import net.neoforged.neoforge.registries.DeferredItem;
 import nrb.artifice_create_crafting.ArtificeCreateCrafting;
+import org.checkerframework.common.returnsreceiver.qual.This;
 import org.jetbrains.annotations.NotNull;
 
 import java.util.concurrent.CompletableFuture;
+import java.util.stream.Stream;
 
 public class CraftingRecipesDataGen extends RecipeProvider {
     public CraftingRecipesDataGen(PackOutput output, CompletableFuture<HolderLookup.Provider> registries) {
@@ -71,13 +74,12 @@ public class CraftingRecipesDataGen extends RecipeProvider {
             "steel_core_modifier",
             "suppressor_attachment_modifier",
             "trick_bullet_modifier",
-//            "cowboy_hat",
+//            "cowboy_hat",         // dont override this recipes
 //            "tricorne",
             "venom_capsule_modifier",
             "voltaic_core_modifier",
             "wind_chamber_modifier"
     };
-
     ShapelessRecipe placeholder = new ShapelessRecipe(
             "",
             CraftingBookCategory.MISC,
@@ -92,7 +94,6 @@ public class CraftingRecipesDataGen extends RecipeProvider {
                 .requires(Tags.Items.GUNPOWDERS)
                 .requires(Items.CHARCOAL)
                 .requires(Items.REDSTONE)
-//                .requires(Ingredient.of(Blocks.IRON_BLOCK, Items.GOLD_BLOCK))
                 .unlockedBy("has_gunpowder", has(Items.GUNPOWDER))
                 .save(output, recipeId(IronsArtificeItems.BLACKPOWDER).withSuffix("_manual_only"));
 
@@ -103,7 +104,10 @@ public class CraftingRecipesDataGen extends RecipeProvider {
                 .save(output, recipeId(IronsArtificeItems.BLACKPOWDER, "from_iron").withSuffix("_manual_only"));
 
         ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, IronsArtificeItems.BULLET.get(), 2)
-                .requires(CommonMetal.IRON.plates)
+                .requires(Ingredient.fromValues(Stream.of(
+                        new Ingredient.TagValue(CommonMetal.IRON.plates),
+                        new Ingredient.TagValue(CommonMetal.ZINC.plates)
+                )))
                 .requires(IronsArtificeItems.BLACKPOWDER, 2)
                 .unlockedBy("has_gunpowder", has(Items.GUNPOWDER))
                 .save(output, recipeId(IronsArtificeItems.BLACKPOWDER, "from_copper").withSuffix("_manual_only"));
@@ -138,6 +142,7 @@ public class CraftingRecipesDataGen extends RecipeProvider {
                 .save(output, recipeId(IronsArtificeItems.SUPRESSOR_ATTACHMENT_MODIFIER));
 
         // Delete all default recipes!
+        // WARN: This a kludge. Placeholder recipe used to disable all default recipes (see placeholder field)
         for (String name : defaultRecipes) {
             output.withConditions(FalseCondition.INSTANCE).accept(
                     ResourceLocation.fromNamespaceAndPath(IronsArtifice.MODID, name),

@@ -5,6 +5,13 @@ build/
 out/
 classes/
 
+
+#
+#
+SelectIngredientSupplier.java
+#
+#
+
 # eclipse
 
 *.launch
