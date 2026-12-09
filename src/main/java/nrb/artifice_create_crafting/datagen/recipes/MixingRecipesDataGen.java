@@ -13,6 +13,7 @@ import net.neoforged.neoforge.common.Tags;
 import nrb.artifice_create_crafting.ArtificeCreateCrafting;
 
 import static nrb.artifice_create_crafting.datagen.recipes.Utils.repeat;
+import static nrb.artifice_create_crafting.datagen.recipes.Utils.getItemName;
 
 @SuppressWarnings("unused")
 public final class MixingRecipesDataGen extends MixingRecipeGen {
@@ -21,14 +22,14 @@ public final class MixingRecipesDataGen extends MixingRecipeGen {
     }
 
     GeneratedRecipe BLACKPOWDER = create(
-            IronsArtificeItems.BLACKPOWDER.getId().getPath(), b -> b
+            getItemName(IronsArtificeItems.BLACKPOWDER), b -> b
                     .require(Tags.Items.GUNPOWDERS)
                     .require(Items.CHARCOAL)
                     .output(IronsArtificeItems.BLACKPOWDER, 2)
     );
 
     GeneratedRecipe OVERCHARGED_POWDER = create(
-            IronsArtificeItems.OVERCHARGED_POWDER.getId().getPath(), b -> {
+            getItemName(IronsArtificeItems.OVERCHARGED_POWDER), b -> {
                 repeat(b, IronsArtificeItems.BLACKPOWDER, 14, b::require);
                 repeat(b, Items.BLAZE_POWDER, 8, b::require);
                 repeat(b, AllItems.CINDER_FLOUR, 6, b::require);
@@ -37,7 +38,7 @@ public final class MixingRecipesDataGen extends MixingRecipeGen {
     );
 
     GeneratedRecipe ANTIGRAVITY_MODIFIER = create(
-            IronsArtificeItems.ANTIGRAVITY_MODIFIER.getId().getPath(), b -> {
+            getItemName(IronsArtificeItems.ANTIGRAVITY_MODIFIER), b -> {
                 repeat(b, IronsArtificeItems.BLACKPOWDER, 4, b::require);
                 repeat(b, Items.ENDER_PEARL, 6, b::require);
                 repeat(b, Items.PHANTOM_MEMBRANE, 2, b::require);
@@ -46,25 +47,11 @@ public final class MixingRecipesDataGen extends MixingRecipeGen {
     );
 
     GeneratedRecipe SEEKING_POWDER = create(
-            IronsArtificeItems.SEEKING_POWDER.getId().getPath(), b -> {
+            getItemName(IronsArtificeItems.SEEKING_POWDER), b -> {
                 repeat(b, IronsArtificeItems.BLACKPOWDER, 4, b::require);
                 repeat(b, Items.AMETHYST_CLUSTER, 6, b::require);
                 repeat(b, Items.GHAST_TEAR, 4, b::require);
                 return b.output(IronsArtificeItems.SEEKING_POWDER, 1);
             }
     );
-
-    /**
-     * Применяет {@code requireFn} к {@code entry} ровно {@code times} раз и возвращает {@code builder}.
-     *
-     * <p>{@code requireFn} передаётся снаружи (обычно ссылка на метод, например {@code b::require}),
-     * метод не зависит от конкретного строителя и его метода. Возврат {@code builder}
-     * позволяет использовать вызов в цепочке.
-     *
-     * @param builder   строитель рецепта
-     * @param entry     добавляемый элемент
-     * @param times     сколько раз повторить добавление
-     * @param requireFn действие над элементом (например, {@code b::require})
-     * @return тот же {@code builder} для чейнинга
-     */
 }

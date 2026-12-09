@@ -1,5 +1,10 @@
 package nrb.artifice_create_crafting.datagen.recipes;
 
+import net.minecraft.references.Items;
+import net.minecraft.world.item.Item;
+import net.neoforged.neoforge.registries.DeferredItem;
+import nrb.artifice_create_crafting.registry.ArtificeItems;
+
 import java.util.function.Consumer;
 
 public class Utils {
@@ -22,5 +27,9 @@ public class Utils {
             requireFn.accept(entry);
         }
         return builder;
+    }
+
+    public static String getItemName(DeferredItem<? extends Item> item) {
+        return item.getId().getPath();
     }
 }

@@ -19,6 +19,8 @@ import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.item.Items;
 
+import static nrb.artifice_create_crafting.datagen.recipes.Utils.getItemName;
+
 import java.util.concurrent.CompletableFuture;
 import java.util.function.UnaryOperator;
 import java.util.stream.Stream;
@@ -39,7 +41,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
     }
 
     GeneratedRecipe SIMPLE_MECHANICAL_COMPONENT = create(
-            IronsArtificeItems.SIMPLE_MECHANICAL_COMPONENTS.getId().getPath(),
+            getItemName(IronsArtificeItems.SIMPLE_MECHANICAL_COMPONENTS),
             b -> b
                     .require(CommonMetal.COPPER.plates)
                     .transitionTo(ArtificeItems.INCOMPLETE_SIMPLE_MECHANICAL_COMPONENTS)
@@ -59,7 +61,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
     );
 
     GeneratedRecipe MECHANICAL_COMPONENT = create(
-            IronsArtificeItems.MECHANICAL_COMPONENTS.getId().getPath(),
+            getItemName(IronsArtificeItems.MECHANICAL_COMPONENTS),
             b -> b
                     .require(CommonMetal.IRON.plates)
                     .transitionTo(ArtificeItems.INCOMPLETE_MECHANICAL_COMPONENTS)
@@ -82,7 +84,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
     );
 
     GeneratedRecipe CLOCKWORK_COMPONENT = create(
-            IronsArtificeItems.CLOCKWORK_COMPONENTS.getId().getPath(),
+            getItemName(IronsArtificeItems.CLOCKWORK_COMPONENTS),
             b -> b
                     .require(CommonMetal.GOLD.plates)
                     .transitionTo(ArtificeItems.INCOMPLETE_CLOCKWORK_COMPONENTS)
@@ -105,7 +107,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
     );
 
     GeneratedRecipe SIX_SHOOTER = create(
-            IronsArtificeItems.SIX_SHOOTER.getId().getPath(),
+            getItemName(IronsArtificeItems.SIX_SHOOTER),
             b -> b
                     .require(AllItems.PRECISION_MECHANISM)
                     .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
@@ -126,7 +128,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
     );
 
     GeneratedRecipe ARQUEBUS = create(
-            IronsArtificeItems.ARQUEBUS.getId().getPath(),
+            getItemName(IronsArtificeItems.ARQUEBUS),
             b -> b
                     .require(AllItems.PRECISION_MECHANISM)
                     .transitionTo(ArtificeItems.INCOMPLETE_ARQUEBUS)
@@ -148,7 +150,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
     );
 
     GeneratedRecipe CLOCKWORK_RIFLE = create(
-            IronsArtificeItems.CLOCKWORK_RIFLE.getId().getPath(),
+            getItemName(IronsArtificeItems.CLOCKWORK_RIFLE),
             b -> b
                     .require(AllItems.PRECISION_MECHANISM)
                     .transitionTo(ArtificeItems.INCOMPLETE_CLOCKWORK_RIFLE)
@@ -170,7 +172,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
     );
 
     GeneratedRecipe VENOM_CAPSULE = create(
-            IronsArtificeItems.VENOM_CAPSULE.getId().getPath(),
+            getItemName(IronsArtificeItems.VENOM_CAPSULE),
             b -> b
                     .require(CommonMetal.GOLD.plates)
                     .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
@@ -193,7 +195,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
     );
 
     GeneratedRecipe SCATTERSHOT = create(
-            IronsArtificeItems.SCATTERSHOT.getId().getPath(),
+            getItemName(IronsArtificeItems.SCATTERSHOT),
             b -> b
                     .require(CommonMetal.GOLD.plates)
                     .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
@@ -207,7 +209,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
     );
 
     GeneratedRecipe BREACHING_SHELLSCATTERSHOT = create(
-            IronsArtificeItems.BREACHING_SHELL.getId().getPath(),
+            getItemName(IronsArtificeItems.BREACHING_SHELL),
             b -> b
                     .require(CommonMetal.GOLD.plates)
                     .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
@@ -221,7 +223,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
     );
 
     GeneratedRecipe WIND_CHAMBER = create(
-            IronsArtificeItems.WIND_CHAMBER.getId().getPath(),
+            getItemName(IronsArtificeItems.WIND_CHAMBER),
             b -> b
                     .require(CommonMetal.COPPER.plates)
                     .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
@@ -235,7 +237,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
     );
 
     GeneratedRecipe SINGULARITY_CHARGE_MODIFIER = create(
-            IronsArtificeItems.SINGULARITY_CHARGE_MODIFIER.getId().getPath(),
+            getItemName(IronsArtificeItems.SINGULARITY_CHARGE_MODIFIER),
             b -> b
                     .require(IronsArtificeItems.BULLET)
                     .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
@@ -250,7 +252,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
     );
 
     GeneratedRecipe HAIR_TRIGGER = create(
-            IronsArtificeItems.HAIR_TRIGGER.getId().getPath(),
+            getItemName(IronsArtificeItems.HAIR_TRIGGER),
             b -> b
                     .require(CommonMetal.COPPER.plates)
                     .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
@@ -264,7 +266,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
     );
 
     GeneratedRecipe GAS_VENT = create(
-            IronsArtificeItems.GAS_VENT.getId().getPath(),
+            getItemName(IronsArtificeItems.GAS_VENT),
             b -> b
                     .require(CommonMetal.COPPER.plates)
                     .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
@@ -278,7 +280,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
     );
 
     GeneratedRecipe GUN_OIL = create(
-            IronsArtificeItems.GUN_OIL.getId().getPath(),
+            getItemName(IronsArtificeItems.GUN_OIL),
             b -> b
                     .require(Items.GLASS_BOTTLE)
                     .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
@@ -296,7 +298,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
     );
 
     GeneratedRecipe BUFFER_SPRING = create(
-            IronsArtificeItems.BUFFER_SPRING.getId().getPath(),
+            getItemName(IronsArtificeItems.BUFFER_SPRING),
             b -> b
                     .require(CommonMetal.IRON.plates)
                     .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
@@ -309,7 +311,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
     );
 
     GeneratedRecipe BULLET_BOX = create(
-            IronsArtificeItems.BULLET_BOX.getId().getPath(),
+            getItemName(IronsArtificeItems.BULLET_BOX),
             b -> b
                     .require(CommonMetal.GOLD.plates)
                     .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
@@ -322,7 +324,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
     );
 
     GeneratedRecipe SOULFIRE_COIN = create(
-            IronsArtificeItems.SOULFIRE_COIN.getId().getPath(),
+            getItemName(IronsArtificeItems.SOULFIRE_COIN),
             b -> b
                     .require(Items.NETHERITE_SCRAP)
                     .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)

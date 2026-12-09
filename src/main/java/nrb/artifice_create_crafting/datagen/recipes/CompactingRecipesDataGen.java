@@ -14,6 +14,7 @@ import net.neoforged.neoforge.common.Tags;
 import nrb.artifice_create_crafting.ArtificeCreateCrafting;
 
 import static nrb.artifice_create_crafting.datagen.recipes.Utils.repeat;
+import static nrb.artifice_create_crafting.datagen.recipes.Utils.getItemName;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -24,7 +25,7 @@ public final class CompactingRecipesDataGen extends CompactingRecipeGen {
     }
 
     GeneratedRecipe SIMPLE_MECHANICAL_COMPONENT = create(
-            IronsArtificeItems.SIMPLE_MECHANICAL_COMPONENTS.getId().getPath(), b -> {
+            getItemName(IronsArtificeItems.SIMPLE_MECHANICAL_COMPONENTS), b -> {
                 repeat(b, CommonMetal.COPPER.plates, 8, b::require);
                 repeat(b, AllBlocks.COGWHEEL, 4, b::require);
                 repeat(b, AllBlocks.LARGE_COGWHEEL, 2, b::require);
@@ -34,7 +35,7 @@ public final class CompactingRecipesDataGen extends CompactingRecipeGen {
     );
 
     GeneratedRecipe FLINTLOCK = create(
-            IronsArtificeItems.FLINTLOCK_PISTOL.getId().getPath(), b -> {
+            getItemName(IronsArtificeItems.FLINTLOCK_PISTOL), b -> {
                 repeat(b, Items.FLINT, 1, b::require);
                 repeat(b, ItemTags.LOGS, 1, b::require);
                 repeat(b, AllBlocks.COGWHEEL, 1, b::require);
@@ -45,7 +46,7 @@ public final class CompactingRecipesDataGen extends CompactingRecipeGen {
     );
 
     GeneratedRecipe MUSKET = create(
-            IronsArtificeItems.MUSKET.getId().getPath(), b -> {
+            getItemName(IronsArtificeItems.MUSKET), b -> {
                 repeat(b, IronsArtificeItems.SIMPLE_MECHANICAL_COMPONENTS, 3, b::require);
                 repeat(b, Ingredient.of(Tags.Items.STRINGS), 1, b::require);
                 repeat(b, ItemTags.LOGS, 3, b::require);
@@ -56,7 +57,7 @@ public final class CompactingRecipesDataGen extends CompactingRecipeGen {
     );
 
     GeneratedRecipe BLUNDERBUSS = create(
-            IronsArtificeItems.BLUNDERBUSS.getId().getPath(), b -> {
+            getItemName(IronsArtificeItems.BLUNDERBUSS), b -> {
                 repeat(b, IronsArtificeItems.MECHANICAL_COMPONENTS, 3, b::require);
                 repeat(b, Items.FLINT, 2, b::require);
                 repeat(b, ItemTags.LOGS, 5, b::require);
@@ -67,7 +68,7 @@ public final class CompactingRecipesDataGen extends CompactingRecipeGen {
     );
 
     GeneratedRecipe INCENDIARY_TIP_MODIFIER = create(
-            IronsArtificeItems.INCENDIARY_TIP_MODIFIER.getId().getPath(), b -> {
+            getItemName(IronsArtificeItems.INCENDIARY_TIP_MODIFIER), b -> {
                 repeat(b, Items.BLAZE_POWDER, 5, b::require);
                 repeat(b, AllItems.STURDY_SHEET, 3, b::require);
                 repeat(b, Tags.Items.INGOTS_IRON, 5, b::require);
@@ -76,7 +77,7 @@ public final class CompactingRecipesDataGen extends CompactingRecipeGen {
     );
 
     GeneratedRecipe CHAIN_LIGHTNING = create(
-            IronsArtificeItems.CHAIN_LIGHTNING.getId().getPath(), b -> {
+            getItemName(IronsArtificeItems.CHAIN_LIGHTNING), b -> {
                 repeat(b, Items.LIGHTNING_ROD, 3, b::require);
                 repeat(b, CommonMetal.COPPER.plates, 6, b::require);
                 repeat(b, Items.REDSTONE, 5, b::require);
@@ -85,7 +86,7 @@ public final class CompactingRecipesDataGen extends CompactingRecipeGen {
     );
 
     GeneratedRecipe FROZEN_JACKET = create(
-            IronsArtificeItems.FROZEN_JACKET.getId().getPath(), b -> {
+            getItemName(IronsArtificeItems.FROZEN_JACKET), b -> {
                 repeat(b, Items.BLUE_ICE, 5, b::require);
                 repeat(b, CommonMetal.IRON.plates, 6, b::require);
                 repeat(b, CommonMetal.IRON.nuggets, 12, b::require);
@@ -94,7 +95,7 @@ public final class CompactingRecipesDataGen extends CompactingRecipeGen {
     );
 
     GeneratedRecipe SPIRAL_TIP_MODIFIER = create(
-            IronsArtificeItems.SPIRAL_TIP_MODIFIER.getId().getPath(), b -> {
+            getItemName(IronsArtificeItems.SPIRAL_TIP_MODIFIER), b -> {
                 repeat(b, Items.NAUTILUS_SHELL, 2, b::require);
                 repeat(b, CommonMetal.ZINC.ingots, 6, b::require);
                 repeat(b, Items.PRISMARINE_SHARD, 3, b::require);
@@ -103,7 +104,7 @@ public final class CompactingRecipesDataGen extends CompactingRecipeGen {
     );
 
     GeneratedRecipe BLACKPOWDER_CHARGE = create(
-            IronsArtificeItems.BLACKPOWDER_CHARGE.getId().getPath(), b -> {
+            getItemName(IronsArtificeItems.BLACKPOWDER_CHARGE), b -> {
                 repeat(b, IronsArtificeItems.BLACKPOWDER, 7, b::require);
                 repeat(b, Tags.Items.LEATHERS, 5, b::require);
                 repeat(b, Items.BLAZE_POWDER, 2, b::require);
@@ -112,7 +113,7 @@ public final class CompactingRecipesDataGen extends CompactingRecipeGen {
     );
 
     GeneratedRecipe CHAIN_SHOT = create(
-            IronsArtificeItems.CHAIN_SHOT.getId().getPath(), b -> {
+            getItemName(IronsArtificeItems.CHAIN_SHOT), b -> {
                 repeat(b, Items.CHAIN, 5, b::require);
                 repeat(b, AllItems.STURDY_SHEET, 2, b::require);
                 repeat(b, CommonMetal.IRON.ingots, 4, b::require);
@@ -121,7 +122,7 @@ public final class CompactingRecipesDataGen extends CompactingRecipeGen {
     );
 
     GeneratedRecipe HOOK_SHOT_MODIFIER = create(
-            IronsArtificeItems.HOOK_SHOT_MODIFIER.getId().getPath(), b -> {
+            getItemName(IronsArtificeItems.HOOK_SHOT_MODIFIER), b -> {
                 repeat(b, Items.CHAIN, 18, b::require);
                 repeat(b, AllItems.STURDY_SHEET, 6, b::require);
                 repeat(b, CommonMetal.IRON.ingots, 3, b::require);
@@ -130,7 +131,7 @@ public final class CompactingRecipesDataGen extends CompactingRecipeGen {
     );
 
     GeneratedRecipe ENCHANTED_BULLET_MODIFIER = create(
-            IronsArtificeItems.ENCHANTED_BULLET_MODIFIER.getId().getPath(), b -> {
+            getItemName(IronsArtificeItems.ENCHANTED_BULLET_MODIFIER), b -> {
                 repeat(b, Items.LAPIS_LAZULI, 8, b::require);
                 repeat(b, IronsArtificeItems.BULLET, 1, b::require);
 //                repeat(b, CommonMetal.IRON.plates, 2, b::require);
@@ -140,7 +141,7 @@ public final class CompactingRecipesDataGen extends CompactingRecipeGen {
     );
 
     GeneratedRecipe TRICK_BULLET_MODIFIER = create(
-            IronsArtificeItems.TRICK_BULLET_MODIFIER.getId().getPath(), b -> {
+            getItemName(IronsArtificeItems.TRICK_BULLET_MODIFIER), b -> {
                 repeat(b, CommonMetal.GOLD.ingots, 8, b::require);
 //                repeat(b, CommonMetal.GOLD.plates, 4, b::require);
                 repeat(b, IronsArtificeItems.BULLET, 1, b::require);
@@ -150,7 +151,7 @@ public final class CompactingRecipesDataGen extends CompactingRecipeGen {
     );
 
     GeneratedRecipe STEEL_CORE = create(
-            IronsArtificeItems.STEEL_CORE.getId().getPath(), b -> {
+            getItemName(IronsArtificeItems.STEEL_CORE), b -> {
                 repeat(b, CommonMetal.IRON.ingots, 8, b::require);
                 repeat(b, IronsArtificeItems.BULLET, 1, b::require);
                 repeat(b, CommonMetal.IRON.plates, 2, b::require);
@@ -159,7 +160,7 @@ public final class CompactingRecipesDataGen extends CompactingRecipeGen {
     );
 
     GeneratedRecipe LEAD_CORE = create(
-            IronsArtificeItems.LEAD_CORE.getId().getPath(), b -> {
+            getItemName(IronsArtificeItems.LEAD_CORE), b -> {
                 repeat(b, CommonMetal.IRON.ingots, 8, b::require);
                 repeat(b, AllItems.STURDY_SHEET, 2, b::require);
                 repeat(b, IronsArtificeItems.BULLET, 1, b::require);
@@ -168,7 +169,7 @@ public final class CompactingRecipesDataGen extends CompactingRecipeGen {
     );
 
     GeneratedRecipe BLOODLETTING_TIP_MODIFIER = create(
-            IronsArtificeItems.BLOODLETTING_TIP_MODIFIER.getId().getPath(), b -> {
+            getItemName(IronsArtificeItems.BLOODLETTING_TIP_MODIFIER), b -> {
                 repeat(b, Items.GHAST_TEAR, 3, b::require);
                 repeat(b, AllItems.ROSE_QUARTZ, 4, b::require);
                 repeat(b, Items.DIAMOND, 3, b::require);
@@ -177,7 +178,7 @@ public final class CompactingRecipesDataGen extends CompactingRecipeGen {
     );
 
     GeneratedRecipe MECHANICAL_REPEATER = create(
-            IronsArtificeItems.MECHANICAL_REPEATER.getId().getPath(), b -> {
+            getItemName(IronsArtificeItems.MECHANICAL_REPEATER), b -> {
                 repeat(b, CommonMetal.GOLD.plates, 6, b::require);
                 repeat(b, IronsArtificeItems.CLOCKWORK_COMPONENTS, 1, b::require);
                 repeat(b, Items.CHAIN, 2, b::require);
@@ -186,7 +187,7 @@ public final class CompactingRecipesDataGen extends CompactingRecipeGen {
     );
 
     GeneratedRecipe MECHANICAL_ACCELERATOR_MODIFIER = create(
-            IronsArtificeItems.MECHANICAL_ACCELERATOR_MODIFIER.getId().getPath(), b -> {
+            getItemName(IronsArtificeItems.MECHANICAL_ACCELERATOR_MODIFIER), b -> {
                 repeat(b, CommonMetal.COPPER.plates, 6, b::require);
                 repeat(b, IronsArtificeItems.SIMPLE_MECHANICAL_COMPONENTS, 1, b::require);
                 repeat(b, Items.CHAIN, 2, b::require);

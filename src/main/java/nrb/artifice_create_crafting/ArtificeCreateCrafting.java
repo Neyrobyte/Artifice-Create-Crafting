@@ -12,8 +12,6 @@ public class ArtificeCreateCrafting {
     public static final String MODID = "artifice_create_crafting";
     private static final Logger LOGGER = LogUtils.getLogger();
 
-//    TODO: Заменить ArtificeItems.ITEM.getId().getPath() на сокращенный метод в этом классе!!
-
     // The constructor for the mod class is the first code that is run when your mod is loaded.
     // FML will recognize some parameter types like IEventBus or ModContainer and pass them in automatically.
     public ArtificeCreateCrafting(IEventBus modEventBus, ModContainer modContainer) {

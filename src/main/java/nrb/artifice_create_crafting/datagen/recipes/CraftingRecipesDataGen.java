@@ -14,13 +14,13 @@ import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.CraftingBookCategory;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.crafting.ShapelessRecipe;
-import net.minecraft.world.level.ItemLike;
 import net.neoforged.neoforge.common.Tags;
 import net.neoforged.neoforge.common.conditions.FalseCondition;
 import net.neoforged.neoforge.registries.DeferredItem;
 import nrb.artifice_create_crafting.ArtificeCreateCrafting;
-import org.checkerframework.common.returnsreceiver.qual.This;
 import org.jetbrains.annotations.NotNull;
+
+import static nrb.artifice_create_crafting.datagen.recipes.Utils.getItemName;
 
 import java.util.concurrent.CompletableFuture;
 import java.util.stream.Stream;
@@ -154,13 +154,13 @@ public class CraftingRecipesDataGen extends RecipeProvider {
 
     private static ResourceLocation recipeId(DeferredItem<? extends Item> item) {
         return ResourceLocation.fromNamespaceAndPath(
-                ArtificeCreateCrafting.MODID, item.getId().getPath()
+                ArtificeCreateCrafting.MODID, getItemName(item)
         );
     }
 
     private static ResourceLocation recipeId(DeferredItem<? extends Item> item, String suffix) {
         return ResourceLocation.fromNamespaceAndPath(
-                ArtificeCreateCrafting.MODID, item.getId().getPath() + "_" + suffix
+                ArtificeCreateCrafting.MODID, getItemName(item) + "_" + suffix
         );
     }
 }
