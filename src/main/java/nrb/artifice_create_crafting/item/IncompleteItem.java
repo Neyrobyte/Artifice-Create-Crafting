@@ -4,11 +4,8 @@ import com.simibubi.create.content.processing.sequenced.SequencedAssemblyItem;
 
 import java.util.function.Consumer;
 
-import io.redspace.irons_artifice.registry.IronsArtificeItems;
 import net.minecraft.client.renderer.BlockEntityWithoutLevelRenderer;
-import nrb.artifice_create_crafting.ArtificeCreateCrafting;
 import nrb.artifice_create_crafting.geo.GeoModel;
-import nrb.artifice_create_crafting.registry.ArtificeItems;
 import software.bernie.geckolib.animatable.GeoItem;
 import software.bernie.geckolib.animatable.client.GeoRenderProvider;
 import software.bernie.geckolib.animatable.instance.AnimatableInstanceCache;
@@ -17,7 +14,7 @@ import software.bernie.geckolib.renderer.GeoItemRenderer;
 import software.bernie.geckolib.util.GeckoLibUtil;
 
 import static nrb.artifice_create_crafting.ArtificeCreateClient.defaultGuns;
-import static nrb.artifice_create_crafting.ArtificeCreateClient.guns;
+import static nrb.artifice_create_crafting.ArtificeCreateClient.incompleteGuns;
 
 public class IncompleteItem extends SequencedAssemblyItem implements GeoItem {
     private final AnimatableInstanceCache cache = GeckoLibUtil.createInstanceCache(this);
@@ -34,9 +31,9 @@ public class IncompleteItem extends SequencedAssemblyItem implements GeoItem {
             @Override
             public BlockEntityWithoutLevelRenderer getGeoItemRenderer() {
                 if (this.renderer == null) {
-                    for (int i = 0; i < guns.length; i++) {
-                        this.renderer = new IncompleteGunRenderer(guns[i], defaultGuns[i]);
-                        System.out.println(guns[i]);
+                    for (int i = 0; i < incompleteGuns.length; i++) {
+                        this.renderer = new IncompleteGunRenderer(incompleteGuns[i], defaultGuns[i]);
+                        System.out.println(incompleteGuns[i]);
                         System.out.println(defaultGuns[i]);
                     }
                 }
@@ -55,12 +52,11 @@ public class IncompleteItem extends SequencedAssemblyItem implements GeoItem {
     }
 
     public static class IncompleteGunRenderer extends GeoItemRenderer<IncompleteItem> {
-        public IncompleteGunRenderer(String gunItem, String defaultGunItem) {
+        public IncompleteGunRenderer(String gunItem, String incompleteGuns) {
             super(new GeoModel<IncompleteItem>(
                     gunItem,
-                    defaultGunItem
+                    incompleteGuns
             ));
-
         }
     }
 }

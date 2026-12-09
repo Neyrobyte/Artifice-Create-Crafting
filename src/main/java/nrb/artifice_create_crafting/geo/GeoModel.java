@@ -2,6 +2,7 @@ package nrb.artifice_create_crafting.geo;
 
 import io.redspace.irons_artifice.IronsArtifice;
 import net.minecraft.resources.ResourceLocation;
+import nrb.artifice_create_crafting.ArtificeCreateCrafting;
 import nrb.artifice_create_crafting.item.IncompleteItem;
 import software.bernie.geckolib.animatable.GeoAnimatable;
 
@@ -10,10 +11,10 @@ public class GeoModel<T extends GeoAnimatable> extends software.bernie.geckolib.
     final ResourceLocation defaultTextureResource;
     final ResourceLocation defaultAnimationResource;
 
-    public GeoModel(String resource, String dafaultResource) {
-        this.resource = ResourceLocation.fromNamespaceAndPath(IronsArtifice.MODID, "geo/item/" + resource + ".geo.json");
-        this.defaultTextureResource = ResourceLocation.fromNamespaceAndPath(IronsArtifice.MODID, "textures/item/" + dafaultResource + ".png");
-        this.defaultAnimationResource = ResourceLocation.fromNamespaceAndPath(IronsArtifice.MODID, "animations/item/" + dafaultResource + ".animation.json");
+    public GeoModel(String resource, String defaultResource) {
+        this.resource = ResourceLocation.fromNamespaceAndPath(ArtificeCreateCrafting.MODID, "geo/item/" + resource + ".geo.json");
+        this.defaultTextureResource = ResourceLocation.fromNamespaceAndPath(IronsArtifice.MODID, "textures/item/" + defaultResource + ".png");
+        this.defaultAnimationResource = ResourceLocation.fromNamespaceAndPath(IronsArtifice.MODID, "animations/item/" + defaultResource + ".animation.json");
     }
 
     @Override
