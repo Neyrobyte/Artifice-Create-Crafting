@@ -9,34 +9,29 @@ import nrb.artifice_create_crafting.registry.ArtificeItems;
 
 import java.util.Arrays;
 
-import static nrb.artifice_create_crafting.ArtificeCreateClient.defaultGuns;
-import static nrb.artifice_create_crafting.ArtificeCreateClient.incompleteGuns;
-
 public class ItemModelDataGen extends net.neoforged.neoforge.client.model.generators.ItemModelProvider {
 
     public ItemModelDataGen(PackOutput output, ExistingFileHelper existingFileHelper) {
         super(output, ArtificeCreateCrafting.MODID, existingFileHelper);
     }
 
+    private static final String[] excludeItems = {
+            ArtificeItems.INCOMPLETE_SIX_SHOOTER.getId().getPath(),
+            ArtificeItems.INCOMPLETE_ARQUEBUS.getId().getPath(),
+            ArtificeItems.INCOMPLETE_CLOCKWORK_RIFLE.getId().getPath()
+    };
+
     @Override
     protected void registerModels() {
         for (var item : ArtificeItems.ITEMS.getEntries()) {
             ResourceLocation id = item.getId();
-            if (Arrays.asList(incompleteGuns).contains(id.getPath())
-                    || Arrays.asList(defaultGuns).contains(id.getPath())) {
-                continue;
+            if (Arrays.asList(excludeItems).contains(id.getPath())) {
+                getBuilder(id.toString())
+                        .parent(new ModelFile.UncheckedModelFile("builtin/entity"));
+            } else {
+                generateTemplatedItem(id, id.withPrefix("item/"));
             }
-            generateTemplatedItem(id, id.withPrefix("item/"));
         }
-//        basicItem(ArtificeCreateCraftingItems.TEST_ITEM.get());
-//        singleTexture(
-//                ArtificeCreateCraftingItems.TEST_ITEM.getRegisteredName(),
-//                mcLoc("item/generated"), "layer0", modLoc("item/test_item")
-//        );
-//        withExistingParent(
-//                ArtificeCreateCraftingItems.TEST_ITEM.getId().toString(),
-//                mcLoc("item/generated")).texture("layer0", "item/test_item"
-//        );
     }
 
     public void generateTemplatedItem(ResourceLocation item, ResourceLocation layer0Texture) {

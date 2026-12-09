@@ -3,10 +3,10 @@ package nrb.artifice_create_crafting.geo;
 import io.redspace.irons_artifice.IronsArtifice;
 import net.minecraft.resources.ResourceLocation;
 import nrb.artifice_create_crafting.ArtificeCreateCrafting;
-import nrb.artifice_create_crafting.item.IncompleteItem;
+import nrb.artifice_create_crafting.item.IncompleteGunItem;
 import software.bernie.geckolib.animatable.GeoAnimatable;
 
-public class GeoModel<T extends GeoAnimatable> extends software.bernie.geckolib.model.GeoModel<IncompleteItem> {
+public class GeoModel<T extends GeoAnimatable> extends software.bernie.geckolib.model.GeoModel<IncompleteGunItem> {
     final ResourceLocation resource;
     final ResourceLocation defaultTextureResource;
     final ResourceLocation defaultAnimationResource;
@@ -18,17 +18,17 @@ public class GeoModel<T extends GeoAnimatable> extends software.bernie.geckolib.
     }
 
     @Override
-    public ResourceLocation getModelResource(IncompleteItem animatable) {
+    public ResourceLocation getModelResource(IncompleteGunItem incompleteGunItem) {
         return resource;
     }
 
     @Override
-    public ResourceLocation getTextureResource(IncompleteItem animatable) {
+    public ResourceLocation getTextureResource(IncompleteGunItem incompleteGunItem) {
         return defaultTextureResource;
     }
 
     @Override
-    public ResourceLocation getAnimationResource(IncompleteItem animatable) {
+    public ResourceLocation getAnimationResource(IncompleteGunItem incompleteGunItem) {
         return defaultAnimationResource;
 
     }
