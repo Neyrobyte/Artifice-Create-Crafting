@@ -1,11 +1,26 @@
 {
   "modmenu.nameTranslation.artifice_create_crafting": "Artifice Create Crafting",
+
   "item.artifice_create_crafting.incomplete_simple_mechanical_components": "Незавершенные простые механические компоненты",
   "item.artifice_create_crafting.incomplete_mechanical_components": "Незавершенные механические компоненты",
   "item.artifice_create_crafting.incomplete_clockwork_components": "Незавершенные заводные компоненты",
+
   "item.artifice_create_crafting.incomplete_blackpowder_revolver": "Незавершенный чёрнопороховой револьвер",
   "item.artifice_create_crafting.incomplete_six_shooter": "Незавершенный шестизарядник",
   "item.artifice_create_crafting.incomplete_arquebus": "Незавершенная аркебуза",
   "item.artifice_create_crafting.incomplete_clockwork_rifle": "Незавершенная заводная винтовка",
+
+  "item.artifice_create_crafting.incomplete_venom_capsule_modifier": "Незавершенная капсула с ядом",
+  "item.artifice_create_crafting.incomplete_scattershot_modifier": "Незавершенная дробь",
+  "item.artifice_create_crafting.incomplete_breaching_shell_modifier": "Незавершенный пробивающий снаряд",
+  "item.artifice_create_crafting.incomplete_wind_chamber_modifier": "Незавершенный воздушный патронник",
+  "item.artifice_create_crafting.incomplete_singularity_charge_modifier": "Незавершенный заряд сингулярности",
+  "item.artifice_create_crafting.incomplete_hair_trigger_modifier": "Незавершенный чувствительный курок",
+  "item.artifice_create_crafting.incomplete_gas_vent_modifier": "Незавершенный газоотвод",
+  "item.artifice_create_crafting.incomplete_gun_oil_modifier": "Незавершенное оружейное масло",
+  "item.artifice_create_crafting.incomplete_buffer_spring_modifier": "Незавершенная буферная пружина",
+  "item.artifice_create_crafting.incomplete_soulfire_coin_modifier": "Незавершенная монетка огня душ",
+  "item.artifice_create_crafting.incomplete_bullet_box": "Незавершенный Bullet Box",
+
   "recipe.artifice_create_crafting.assembly.haunting": "Призрачное наполнение"
 }

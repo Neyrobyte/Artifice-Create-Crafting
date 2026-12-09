@@ -62,64 +62,62 @@ public final class ArtificeItems {
 
     // ===========
     // Modifiers
-//    public static final DeferredItem<IncompleteItem> INCOMPLETE_VENOM_CAPSULE = ITEMS.register(
-//            "incomplete_venom_capsule_modifier",
-//            () -> new IncompleteItem(new Item.Properties())
-//    );
-//
-//    public static final DeferredItem<IncompleteItem> INCOMPLETE_SCATTERSHOT = ITEMS.register(
-//            "incomplete_scattershot_modifier",
-//            () -> new IncompleteItem(new Item.Properties())
-//    );
-//
-//    public static final DeferredItem<IncompleteItem> INCOMPLETE_BREACHING_SHELL = ITEMS.register(
-//            "incomplete_breaching_shell_modifier",
-//            () -> new IncompleteItem(new Item.Properties())
-//    );
-//
-//    public static final DeferredItem<IncompleteItem> INCOMPLETE_WIND_CHAMBER = ITEMS.register(
-//            "incomplete_wind_chamber_modifier",
-//            () -> new IncompleteItem(new Item.Properties())
-//    );
-//
-//    public static final DeferredItem<IncompleteItem> INCOMPLETE_SINGULARITY_CHARGE_MODIFIER = ITEMS.register(
-//            "incomplete_singularity_charge_modifier",
-//            () -> new IncompleteItem(new Item.Properties())
-//    );
-//
-//    public static final DeferredItem<IncompleteItem> INCOMPLETE_HAIR_TRIGGER = ITEMS.register(
-//            "incomplete_hair_trigger_modifier",
-//            () -> new IncompleteItem(new Item.Properties())
-//    );
-//
-//    public static final DeferredItem<IncompleteItem> INCOMPLETE_GAS_VENT = ITEMS.register(
-//            "incomplete_gas_vent_modifier",
-//            () -> new IncompleteItem(new Item.Properties())
-//    );
-//
-//    public static final DeferredItem<IncompleteItem> INCOMPLETE_GUN_OIL = ITEMS.register(
-//            "incomplete_gun_oil_modifier",
-//            () -> new IncompleteItem(new Item.Properties())
-//    );
-//
-//    public static final DeferredItem<IncompleteItem> INCOMPLETE_BUFFER_SPRING = ITEMS.register(
-//            "incomplete_buffer_spring_modifier",
-//            () -> new IncompleteItem(new Item.Properties())
-//    );
-//
-//    public static final DeferredItem<IncompleteItem> INCOMPLETE_SOULFIRE_COIN = ITEMS.register(
-//            "incomplete_soulfire_coin_modifier",
-//            () -> new IncompleteItem(new Item.Properties())
-//    );
+    public static final DeferredItem<IncompleteItem> INCOMPLETE_VENOM_CAPSULE = ITEMS.register(
+            "incomplete_venom_capsule_modifier",
+            () -> new IncompleteItem(new Item.Properties())
+    );
+
+    public static final DeferredItem<IncompleteItem> INCOMPLETE_SCATTERSHOT = ITEMS.register(
+            "incomplete_scattershot_modifier",
+            () -> new IncompleteItem(new Item.Properties())
+    );
+
+    public static final DeferredItem<IncompleteItem> INCOMPLETE_BREACHING_SHELL = ITEMS.register(
+            "incomplete_breaching_shell_modifier",
+            () -> new IncompleteItem(new Item.Properties())
+    );
+
+    public static final DeferredItem<IncompleteItem> INCOMPLETE_WIND_CHAMBER = ITEMS.register(
+            "incomplete_wind_chamber_modifier",
+            () -> new IncompleteItem(new Item.Properties())
+    );
+
+    public static final DeferredItem<IncompleteItem> INCOMPLETE_SINGULARITY_CHARGE_MODIFIER = ITEMS.register(
+            "incomplete_singularity_charge_modifier",
+            () -> new IncompleteItem(new Item.Properties())
+    );
+
+    public static final DeferredItem<IncompleteItem> INCOMPLETE_HAIR_TRIGGER = ITEMS.register(
+            "incomplete_hair_trigger_modifier",
+            () -> new IncompleteItem(new Item.Properties())
+    );
+
+    public static final DeferredItem<IncompleteItem> INCOMPLETE_GAS_VENT = ITEMS.register(
+            "incomplete_gas_vent_modifier",
+            () -> new IncompleteItem(new Item.Properties())
+    );
+
+    public static final DeferredItem<IncompleteItem> INCOMPLETE_GUN_OIL = ITEMS.register(
+            "incomplete_gun_oil_modifier",
+            () -> new IncompleteItem(new Item.Properties())
+    );
+
+    public static final DeferredItem<IncompleteItem> INCOMPLETE_BUFFER_SPRING = ITEMS.register(
+            "incomplete_buffer_spring_modifier",
+            () -> new IncompleteItem(new Item.Properties())
+    );
+
+    public static final DeferredItem<IncompleteItem> INCOMPLETE_SOULFIRE_COIN = ITEMS.register(
+            "incomplete_soulfire_coin_modifier",
+            () -> new IncompleteItem(new Item.Properties())
+    );
 
     // ===========
     // Bullet box
-//    public static final DeferredItem<IncompleteItem> INCOMPLETE_BULLET_BOX = ITEMS.register(
-//            "incomplete_bullet_box",
-//            () -> new IncompleteItem(new Item.Properties())
-//    );
-
-//    public static final DeferredItem<Item> TEST_ITEM = ITEMS.registerSimpleItem("test_item");
+    public static final DeferredItem<IncompleteItem> INCOMPLETE_BULLET_BOX = ITEMS.register(
+            "incomplete_bullet_box",
+            () -> new IncompleteItem(new Item.Properties())
+    );
 
     public static void register(IEventBus modEventBus) {
         ITEMS.register(modEventBus);

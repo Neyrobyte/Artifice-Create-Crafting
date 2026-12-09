@@ -175,7 +175,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
             getItemName(IronsArtificeItems.VENOM_CAPSULE),
             b -> b
                     .require(CommonMetal.GOLD.plates)
-                    .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
+                    .transitionTo(ArtificeItems.INCOMPLETE_VENOM_CAPSULE)
                     .addOutput(IronsArtificeItems.VENOM_CAPSULE, 100)
                     .loops(1)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
@@ -198,7 +198,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
             getItemName(IronsArtificeItems.SCATTERSHOT),
             b -> b
                     .require(CommonMetal.GOLD.plates)
-                    .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
+                    .transitionTo(ArtificeItems.INCOMPLETE_SCATTERSHOT)
                     .addOutput(IronsArtificeItems.SCATTERSHOT, 100)
                     .loops(8)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
@@ -212,7 +212,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
             getItemName(IronsArtificeItems.BREACHING_SHELL),
             b -> b
                     .require(CommonMetal.GOLD.plates)
-                    .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
+                    .transitionTo(ArtificeItems.INCOMPLETE_BREACHING_SHELL)
                     .addOutput(IronsArtificeItems.BREACHING_SHELL, 100)
                     .loops(8)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
@@ -226,7 +226,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
             getItemName(IronsArtificeItems.WIND_CHAMBER),
             b -> b
                     .require(CommonMetal.COPPER.plates)
-                    .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
+                    .transitionTo(ArtificeItems.INCOMPLETE_WIND_CHAMBER)
                     .addOutput(IronsArtificeItems.WIND_CHAMBER, 100)
                     .loops(8)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
@@ -240,7 +240,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
             getItemName(IronsArtificeItems.SINGULARITY_CHARGE_MODIFIER),
             b -> b
                     .require(IronsArtificeItems.BULLET)
-                    .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
+                    .transitionTo(ArtificeItems.INCOMPLETE_SINGULARITY_CHARGE_MODIFIER)
                     .addOutput(IronsArtificeItems.SINGULARITY_CHARGE_MODIFIER, 100)
                     .loops(3)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
@@ -255,7 +255,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
             getItemName(IronsArtificeItems.HAIR_TRIGGER),
             b -> b
                     .require(CommonMetal.COPPER.plates)
-                    .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
+                    .transitionTo(ArtificeItems.INCOMPLETE_HAIR_TRIGGER)
                     .addOutput(IronsArtificeItems.HAIR_TRIGGER, 100)
                     .loops(5)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
@@ -269,7 +269,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
             getItemName(IronsArtificeItems.GAS_VENT),
             b -> b
                     .require(CommonMetal.COPPER.plates)
-                    .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
+                    .transitionTo(ArtificeItems.INCOMPLETE_GAS_VENT)
                     .addOutput(IronsArtificeItems.GAS_VENT, 100)
                     .loops(5)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
@@ -283,7 +283,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
             getItemName(IronsArtificeItems.GUN_OIL),
             b -> b
                     .require(Items.GLASS_BOTTLE)
-                    .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
+                    .transitionTo(ArtificeItems.INCOMPLETE_GUN_OIL)
                     .addOutput(IronsArtificeItems.GUN_OIL, 100)
                     .loops(3)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
@@ -301,7 +301,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
             getItemName(IronsArtificeItems.BUFFER_SPRING),
             b -> b
                     .require(CommonMetal.IRON.plates)
-                    .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
+                    .transitionTo(ArtificeItems.INCOMPLETE_BUFFER_SPRING)
                     .addOutput(IronsArtificeItems.BUFFER_SPRING, 100)
                     .loops(6)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
@@ -314,7 +314,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
             getItemName(IronsArtificeItems.BULLET_BOX),
             b -> b
                     .require(CommonMetal.GOLD.plates)
-                    .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
+                    .transitionTo(ArtificeItems.INCOMPLETE_BULLET_BOX)
                     .addOutput(IronsArtificeItems.BULLET_BOX, 100)
                     .loops(6)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
@@ -327,7 +327,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
             getItemName(IronsArtificeItems.SOULFIRE_COIN),
             b -> b
                     .require(Items.NETHERITE_SCRAP)
-                    .transitionTo(ArtificeItems.INCOMPLETE_SIX_SHOOTER)
+                    .transitionTo(ArtificeItems.INCOMPLETE_SOULFIRE_COIN)
                     .addOutput(IronsArtificeItems.SOULFIRE_COIN, 100)
                     .loops(3)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
