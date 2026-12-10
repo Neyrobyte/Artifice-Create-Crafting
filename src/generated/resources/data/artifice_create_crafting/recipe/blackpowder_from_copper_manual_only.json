@@ -2,9 +2,14 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "tag": "c:plates/iron"
-    },
+    [
+      {
+        "tag": "c:plates/iron"
+      },
+      {
+        "tag": "c:plates/zinc"
+      }
+    ],
     {
       "item": "irons_artifice:blackpowder"
     },

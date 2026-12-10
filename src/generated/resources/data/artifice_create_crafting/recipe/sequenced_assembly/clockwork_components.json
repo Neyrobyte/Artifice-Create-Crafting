@@ -30,7 +30,23 @@
           "item": "artifice_create_crafting:incomplete_clockwork_components"
         },
         {
-          "tag": "c:plates/gold"
+          "item": "create:shaft"
+        }
+      ],
+      "results": [
+        {
+          "id": "artifice_create_crafting:incomplete_clockwork_components"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "artifice_create_crafting:incomplete_clockwork_components"
+        },
+        {
+          "item": "create:large_cogwheel"
         }
       ],
       "results": [
@@ -63,22 +79,6 @@
         },
         {
           "item": "minecraft:redstone"
-        }
-      ],
-      "results": [
-        {
-          "id": "artifice_create_crafting:incomplete_clockwork_components"
-        }
-      ]
-    },
-    {
-      "type": "create:deploying",
-      "ingredients": [
-        {
-          "item": "artifice_create_crafting:incomplete_clockwork_components"
-        },
-        {
-          "item": "create:large_cogwheel"
         }
       ],
       "results": [

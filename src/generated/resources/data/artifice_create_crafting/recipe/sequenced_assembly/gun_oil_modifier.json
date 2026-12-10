@@ -15,7 +15,7 @@
       "type": "create:deploying",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_six_shooter"
+          "item": "artifice_create_crafting:incomplete_gun_oil_modifier"
         },
         {
           "item": "irons_artifice:simple_mechanical_components"
@@ -23,7 +23,7 @@
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_six_shooter"
+          "id": "artifice_create_crafting:incomplete_gun_oil_modifier"
         }
       ]
     },
@@ -31,7 +31,7 @@
       "type": "create:deploying",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_six_shooter"
+          "item": "artifice_create_crafting:incomplete_gun_oil_modifier"
         },
         {
           "item": "minecraft:redstone"
@@ -39,7 +39,7 @@
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_six_shooter"
+          "id": "artifice_create_crafting:incomplete_gun_oil_modifier"
         }
       ]
     },
@@ -47,7 +47,7 @@
       "type": "create:filling",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_six_shooter"
+          "item": "artifice_create_crafting:incomplete_gun_oil_modifier"
         },
         {
           "type": "neoforge:tag",
@@ -57,12 +57,12 @@
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_six_shooter"
+          "id": "artifice_create_crafting:incomplete_gun_oil_modifier"
         }
       ]
     }
   ],
   "transitional_item": {
-    "id": "artifice_create_crafting:incomplete_six_shooter"
+    "id": "artifice_create_crafting:incomplete_gun_oil_modifier"
   }
 }

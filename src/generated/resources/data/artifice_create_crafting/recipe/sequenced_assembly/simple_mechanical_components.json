@@ -26,23 +26,7 @@
           "item": "artifice_create_crafting:incomplete_simple_mechanical_components"
         },
         {
-          "tag": "c:plates/copper"
-        }
-      ],
-      "results": [
-        {
-          "id": "artifice_create_crafting:incomplete_simple_mechanical_components"
-        }
-      ]
-    },
-    {
-      "type": "create:deploying",
-      "ingredients": [
-        {
-          "item": "artifice_create_crafting:incomplete_simple_mechanical_components"
-        },
-        {
-          "tag": "c:plates/copper"
+          "item": "create:shaft"
         }
       ],
       "results": [
@@ -59,6 +43,22 @@
         },
         {
           "item": "create:cogwheel"
+        }
+      ],
+      "results": [
+        {
+          "id": "artifice_create_crafting:incomplete_simple_mechanical_components"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "artifice_create_crafting:incomplete_simple_mechanical_components"
+        },
+        {
+          "tag": "c:plates/copper"
         }
       ],
       "results": [

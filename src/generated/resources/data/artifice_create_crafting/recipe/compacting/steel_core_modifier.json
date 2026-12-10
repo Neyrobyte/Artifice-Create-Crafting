@@ -26,13 +26,13 @@
       "tag": "c:ingots/iron"
     },
     {
-      "tag": "c:plates/iron"
-    },
-    {
-      "tag": "c:plates/iron"
-    },
-    {
       "item": "irons_artifice:bullet"
+    },
+    {
+      "tag": "c:plates/iron"
+    },
+    {
+      "tag": "c:plates/iron"
     }
   ],
   "results": [

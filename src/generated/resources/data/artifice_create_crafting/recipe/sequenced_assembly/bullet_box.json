@@ -15,7 +15,23 @@
       "type": "create:deploying",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_six_shooter"
+          "item": "artifice_create_crafting:incomplete_bullet_box"
+        },
+        {
+          "item": "irons_artifice:bullet"
+        }
+      ],
+      "results": [
+        {
+          "id": "artifice_create_crafting:incomplete_bullet_box"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "artifice_create_crafting:incomplete_bullet_box"
         },
         {
           "tag": "c:plates/gold"
@@ -23,7 +39,7 @@
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_six_shooter"
+          "id": "artifice_create_crafting:incomplete_bullet_box"
         }
       ]
     },
@@ -31,12 +47,12 @@
       "type": "create:cutting",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_six_shooter"
+          "item": "artifice_create_crafting:incomplete_bullet_box"
         }
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_six_shooter"
+          "id": "artifice_create_crafting:incomplete_bullet_box"
         }
       ]
     },
@@ -44,17 +60,17 @@
       "type": "create:pressing",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_six_shooter"
+          "item": "artifice_create_crafting:incomplete_bullet_box"
         }
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_six_shooter"
+          "id": "artifice_create_crafting:incomplete_bullet_box"
         }
       ]
     }
   ],
   "transitional_item": {
-    "id": "artifice_create_crafting:incomplete_six_shooter"
+    "id": "artifice_create_crafting:incomplete_bullet_box"
   }
 }

@@ -22,7 +22,7 @@
           "item": "artifice_create_crafting:incomplete_six_shooter"
         },
         {
-          "tag": "minecraft:logs"
+          "tag": "c:plates/iron"
         }
       ],
       "results": [
@@ -38,7 +38,7 @@
           "item": "artifice_create_crafting:incomplete_six_shooter"
         },
         {
-          "item": "create:sturdy_sheet"
+          "tag": "minecraft:logs"
         }
       ],
       "results": [

@@ -1,9 +1,9 @@
 {
   "type": "create:sequenced_assembly",
   "ingredient": {
-    "tag": "c:ores/netherite_scrap"
+    "tag": "c:plates/gold"
   },
-  "loops": 10,
+  "loops": 8,
   "results": [
     {
       "chance": 100.0,
@@ -15,7 +15,7 @@
       "type": "create:deploying",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_six_shooter"
+          "item": "artifice_create_crafting:incomplete_breaching_shell_modifier"
         },
         {
           "item": "create:sturdy_sheet"
@@ -23,7 +23,7 @@
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_six_shooter"
+          "id": "artifice_create_crafting:incomplete_breaching_shell_modifier"
         }
       ]
     },
@@ -31,7 +31,7 @@
       "type": "create:deploying",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_six_shooter"
+          "item": "artifice_create_crafting:incomplete_breaching_shell_modifier"
         },
         {
           "item": "minecraft:flint"
@@ -39,12 +39,12 @@
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_six_shooter"
+          "id": "artifice_create_crafting:incomplete_breaching_shell_modifier"
         }
       ]
     }
   ],
   "transitional_item": {
-    "id": "artifice_create_crafting:incomplete_six_shooter"
+    "id": "artifice_create_crafting:incomplete_breaching_shell_modifier"
   }
 }

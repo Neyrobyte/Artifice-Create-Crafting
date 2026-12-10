@@ -15,7 +15,7 @@
       "type": "create:deploying",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_six_shooter"
+          "item": "artifice_create_crafting:incomplete_gas_vent_modifier"
         },
         {
           "item": "irons_artifice:simple_mechanical_components"
@@ -23,7 +23,7 @@
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_six_shooter"
+          "id": "artifice_create_crafting:incomplete_gas_vent_modifier"
         }
       ]
     },
@@ -31,15 +31,15 @@
       "type": "create:deploying",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_six_shooter"
+          "item": "artifice_create_crafting:incomplete_gas_vent_modifier"
         },
         {
-          "tag": "c:plates/copper"
+          "tag": "c:nuggets/copper"
         }
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_six_shooter"
+          "id": "artifice_create_crafting:incomplete_gas_vent_modifier"
         }
       ]
     },
@@ -47,17 +47,17 @@
       "type": "create:cutting",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_six_shooter"
+          "item": "artifice_create_crafting:incomplete_gas_vent_modifier"
         }
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_six_shooter"
+          "id": "artifice_create_crafting:incomplete_gas_vent_modifier"
         }
       ]
     }
   ],
   "transitional_item": {
-    "id": "artifice_create_crafting:incomplete_six_shooter"
+    "id": "artifice_create_crafting:incomplete_gas_vent_modifier"
   }
 }

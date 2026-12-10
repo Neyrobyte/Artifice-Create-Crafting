@@ -50,11 +50,11 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
                     .addOutput(AllBlocks.MECHANICAL_PUMP, 3)
                     .loops(2)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
-                            .require(CommonMetal.COPPER.plates))
-                    .addStep(DeployerApplicationRecipe::new, rb -> rb
-                            .require(CommonMetal.COPPER.plates))
+                            .require(AllBlocks.SHAFT))
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(AllBlocks.COGWHEEL))
+                    .addStep(DeployerApplicationRecipe::new, rb -> rb
+                            .require(CommonMetal.COPPER.plates))
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(AllItems.ANDESITE_ALLOY))
                     .addStep(PressingRecipe::new, rb -> rb)
@@ -71,13 +71,13 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
                     .addOutput(Items.IRON_TRAPDOOR, 5)
                     .loops(2)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
-                            .require(CommonMetal.IRON.plates))
+                            .require(AllBlocks.SHAFT))
+                    .addStep(DeployerApplicationRecipe::new, rb -> rb
+                            .require(AllBlocks.COGWHEEL))
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(Items.CHAIN))
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(Items.REDSTONE))
-                    .addStep(DeployerApplicationRecipe::new, rb -> rb
-                            .require(AllBlocks.COGWHEEL))
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(IronsArtificeItems.SIMPLE_MECHANICAL_COMPONENTS))
                     .addStep(PressingRecipe::new, rb -> rb)
@@ -94,13 +94,13 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
                     .addOutput(AllBlocks.DESK_BELL, 5)
                     .loops(2)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
-                            .require(CommonMetal.GOLD.plates))
+                            .require(AllBlocks.SHAFT))
+                    .addStep(DeployerApplicationRecipe::new, rb -> rb
+                            .require(AllBlocks.LARGE_COGWHEEL))
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(Items.DIAMOND))
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(Items.REDSTONE))
-                    .addStep(DeployerApplicationRecipe::new, rb -> rb
-                            .require(AllBlocks.LARGE_COGWHEEL))
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(IronsArtificeItems.MECHANICAL_COMPONENTS))
                     .addStep(PressingRecipe::new, rb -> rb)
@@ -115,9 +115,9 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
                     .addOutput(AllItems.ZINC_INGOT, 10)
                     .loops(3)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
-                            .require(Ingredient.of(ItemTags.LOGS)))
-                    .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(CommonMetal.IRON.plates))
+                    .addStep(DeployerApplicationRecipe::new, rb -> rb
+                            .require(Ingredient.of(ItemTags.LOGS)))
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(IronsArtificeItems.MECHANICAL_COMPONENTS))
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
@@ -137,9 +137,9 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
                     .addOutput(AllItems.ANDESITE_ALLOY, 5)
                     .loops(4)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
-                            .require(Ingredient.of(ItemTags.LOGS)))
-                    .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(AllItems.STURDY_SHEET))
+                    .addStep(DeployerApplicationRecipe::new, rb -> rb
+                            .require(Ingredient.of(ItemTags.LOGS)))
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(IronsArtificeItems.CLOCKWORK_COMPONENTS))
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
@@ -159,9 +159,9 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
                     .addOutput(Items.NETHERITE_SCRAP, 10)
                     .loops(5)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
-                            .require(Ingredient.of(ItemTags.LOGS)))
-                    .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(Items.NETHERITE_SCRAP))
+                    .addStep(DeployerApplicationRecipe::new, rb -> rb
+                            .require(Ingredient.of(ItemTags.LOGS)))
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(IronsArtificeItems.CLOCKWORK_COMPONENTS))
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
@@ -254,14 +254,14 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
     GeneratedRecipe HAIR_TRIGGER = create(
             getItemName(IronsArtificeItems.HAIR_TRIGGER),
             b -> b
-                    .require(CommonMetal.COPPER.plates)
+                    .require(CommonMetal.COPPER.nuggets)
                     .transitionTo(ArtificeItems.INCOMPLETE_HAIR_TRIGGER)
                     .addOutput(IronsArtificeItems.HAIR_TRIGGER, 100)
                     .loops(5)
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(IronsArtificeItems.SIMPLE_MECHANICAL_COMPONENTS))
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
-                            .require(CommonMetal.COPPER.nuggets))
+                            .require(CommonMetal.COPPER.plates))
                     .addStep(CuttingRecipe::new, rb -> rb)
     );
 
@@ -275,7 +275,7 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(IronsArtificeItems.SIMPLE_MECHANICAL_COMPONENTS))
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
-                            .require(CommonMetal.COPPER.plates))
+                            .require(CommonMetal.COPPER.nuggets))
                     .addStep(CuttingRecipe::new, rb -> rb)
     );
 
@@ -317,6 +317,8 @@ public final class SequencedAssemblyRecipesDataGen extends SequencedAssemblyReci
                     .transitionTo(ArtificeItems.INCOMPLETE_BULLET_BOX)
                     .addOutput(IronsArtificeItems.BULLET_BOX, 100)
                     .loops(6)
+                    .addStep(DeployerApplicationRecipe::new, rb -> rb
+                            .require(IronsArtificeItems.BULLET))
                     .addStep(DeployerApplicationRecipe::new, rb -> rb
                             .require(CommonMetal.GOLD.plates))
                     .addStep(CuttingRecipe::new, rb -> rb)

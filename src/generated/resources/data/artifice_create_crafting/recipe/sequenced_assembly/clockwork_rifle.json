@@ -26,7 +26,7 @@
           "item": "artifice_create_crafting:incomplete_clockwork_rifle"
         },
         {
-          "tag": "minecraft:logs"
+          "item": "minecraft:netherite_scrap"
         }
       ],
       "results": [
@@ -42,7 +42,7 @@
           "item": "artifice_create_crafting:incomplete_clockwork_rifle"
         },
         {
-          "item": "minecraft:netherite_scrap"
+          "tag": "minecraft:logs"
         }
       ],
       "results": [

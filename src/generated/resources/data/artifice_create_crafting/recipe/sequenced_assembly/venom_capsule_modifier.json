@@ -14,7 +14,7 @@
       "type": "create:deploying",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_six_shooter"
+          "item": "artifice_create_crafting:incomplete_venom_capsule_modifier"
         },
         {
           "item": "minecraft:glass_bottle"
@@ -22,7 +22,7 @@
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_six_shooter"
+          "id": "artifice_create_crafting:incomplete_venom_capsule_modifier"
         }
       ]
     },
@@ -30,7 +30,7 @@
       "type": "create:deploying",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_six_shooter"
+          "item": "artifice_create_crafting:incomplete_venom_capsule_modifier"
         },
         [
           {
@@ -43,7 +43,7 @@
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_six_shooter"
+          "id": "artifice_create_crafting:incomplete_venom_capsule_modifier"
         }
       ]
     },
@@ -51,7 +51,7 @@
       "type": "create:filling",
       "ingredients": [
         {
-          "item": "artifice_create_crafting:incomplete_six_shooter"
+          "item": "artifice_create_crafting:incomplete_venom_capsule_modifier"
         },
         {
           "type": "neoforge:compound",
@@ -92,12 +92,12 @@
       ],
       "results": [
         {
-          "id": "artifice_create_crafting:incomplete_six_shooter"
+          "id": "artifice_create_crafting:incomplete_venom_capsule_modifier"
         }
       ]
     }
   ],
   "transitional_item": {
-    "id": "artifice_create_crafting:incomplete_six_shooter"
+    "id": "artifice_create_crafting:incomplete_venom_capsule_modifier"
   }
 }

@@ -30,7 +30,23 @@
           "item": "artifice_create_crafting:incomplete_mechanical_components"
         },
         {
-          "tag": "c:plates/iron"
+          "item": "create:shaft"
+        }
+      ],
+      "results": [
+        {
+          "id": "artifice_create_crafting:incomplete_mechanical_components"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "artifice_create_crafting:incomplete_mechanical_components"
+        },
+        {
+          "item": "create:cogwheel"
         }
       ],
       "results": [
@@ -63,22 +79,6 @@
         },
         {
           "item": "minecraft:redstone"
-        }
-      ],
-      "results": [
-        {
-          "id": "artifice_create_crafting:incomplete_mechanical_components"
-        }
-      ]
-    },
-    {
-      "type": "create:deploying",
-      "ingredients": [
-        {
-          "item": "artifice_create_crafting:incomplete_mechanical_components"
-        },
-        {
-          "item": "create:cogwheel"
         }
       ],
       "results": [

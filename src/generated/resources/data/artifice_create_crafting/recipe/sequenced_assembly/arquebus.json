@@ -26,7 +26,7 @@
           "item": "artifice_create_crafting:incomplete_arquebus"
         },
         {
-          "tag": "minecraft:logs"
+          "item": "create:sturdy_sheet"
         }
       ],
       "results": [
@@ -42,7 +42,7 @@
           "item": "artifice_create_crafting:incomplete_arquebus"
         },
         {
-          "item": "create:sturdy_sheet"
+          "tag": "minecraft:logs"
         }
       ],
       "results": [
