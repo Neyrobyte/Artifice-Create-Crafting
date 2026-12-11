@@ -2,7 +2,6 @@ package nrb.artifice_create_crafting.mixin;
 
 import io.redspace.irons_artifice.entity.Illificer;
 import io.redspace.irons_artifice.registry.IronsArtificeItems;
-import net.minecraft.util.RandomSource;
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.item.ItemStack;
 import org.spongepowered.asm.mixin.Mixin;
@@ -28,7 +27,9 @@ public abstract class IllificerMixin {
                 return drops.add(itemEntity);
             }
         } else {
-            return drops.add(itemEntity);
+            if (itemEntity.level().getRandom().nextInt(100) < 80) {
+                return drops.add(itemEntity);
+            }
         }
         return false;
     }
