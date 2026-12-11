@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_gunpowder": {
+    "has_precursor": {
       "conditions": {
         "items": [
           {
-            "items": "minecraft:gunpowder"
+            "items": "irons_artifice:blackpowder"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "artifice_create_crafting:blackpowder_from_copper_manual_only"
+        "recipe": "artifice_create_crafting:blackpowder_from_copper"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -21,12 +21,12 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_gunpowder"
+      "has_precursor"
     ]
   ],
   "rewards": {
     "recipes": [
-      "artifice_create_crafting:blackpowder_from_copper_manual_only"
+      "artifice_create_crafting:blackpowder_from_copper"
     ]
   }
 }

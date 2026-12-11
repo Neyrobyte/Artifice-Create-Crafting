@@ -97,20 +97,31 @@ public class CraftingRecipesDataGen extends RecipeProvider {
                 .unlockedBy("has_gunpowder", has(Items.GUNPOWDER))
                 .save(output, recipeId(IronsArtificeItems.BLACKPOWDER).withSuffix("_manual_only"));
 
-        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, IronsArtificeItems.BULLET.get(), 1)
-                .requires(CommonMetal.COPPER.plates)
-                .requires(IronsArtificeItems.BLACKPOWDER, 2)
-                .unlockedBy("has_gunpowder", has(Items.GUNPOWDER))
-                .save(output, recipeId(IronsArtificeItems.BLACKPOWDER, "from_iron").withSuffix("_manual_only"));
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, IronsArtificeItems.BULLET.get(), 1)
+                .pattern("S")
+                .pattern("C")
+                .define('S', CommonMetal.COPPER.plates)
+                .define('C', IronsArtificeItems.BLACKPOWDER)
+                .unlockedBy("has_precursor", has(IronsArtificeItems.BLACKPOWDER))
+                .save(output, recipeId(IronsArtificeItems.BLACKPOWDER, "from_copper"));
 
-        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, IronsArtificeItems.BULLET.get(), 2)
-                .requires(Ingredient.fromValues(Stream.of(
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, IronsArtificeItems.BULLET.get(), 2)
+                .pattern("S")
+                .pattern("C")
+                .define('S', Ingredient.fromValues(Stream.of(
                         new Ingredient.TagValue(CommonMetal.IRON.plates),
-                        new Ingredient.TagValue(CommonMetal.ZINC.plates)
-                )))
-                .requires(IronsArtificeItems.BLACKPOWDER, 2)
-                .unlockedBy("has_gunpowder", has(Items.GUNPOWDER))
-                .save(output, recipeId(IronsArtificeItems.BLACKPOWDER, "from_copper").withSuffix("_manual_only"));
+                        new Ingredient.TagValue(CommonMetal.ZINC.plates))))
+                .define('C', IronsArtificeItems.BLACKPOWDER)
+                .unlockedBy("has_precursor", has(IronsArtificeItems.BLACKPOWDER))
+                .save(output, recipeId(IronsArtificeItems.BLACKPOWDER, "from_iron_or_zinc"));
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, IronsArtificeItems.BULLET.get(), 4)
+                .pattern("S")
+                .pattern("C")
+                .define('S', CommonMetal.BRASS.plates)
+                .define('C', IronsArtificeItems.BLACKPOWDER)
+                .unlockedBy("has_precursor", has(IronsArtificeItems.BLACKPOWDER))
+                .save(output, recipeId(IronsArtificeItems.BLACKPOWDER, "from_brass"));
 
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, IronsArtificeItems.SCOPE_ATTACHMENT_MODIFIER.get())
                 .pattern("S")
